@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="kk"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>БӨЖ 14. Тәрбиелік іс-шаралар жоспары</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
+<style>
+:root{--bg:#050508;--navy:#0a1033;--vio:#8a2be2;--cy:#00e5ff;--tx:#e8eaf2;--mu:#b4b9cc;--hf:'Space Grotesk','Inter',system-ui,sans-serif;--bf:'Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:var(--bg);color:var(--tx);font:17px/1.55 var(--bf);overflow:hidden}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
+main{position:relative;z-index:1;height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
+section{min-height:100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:56px 76px 48px 28px;max-width:1040px;margin:0 auto}
+h1,h2{font:700 clamp(1.5rem,3.6vw,2.6rem)/1.15 var(--hf);letter-spacing:-.01em}
+h1{font-size:clamp(1.9rem,5vw,3.6rem)}
+p{max-width:68ch}
+.mu{color:var(--cy);font:600 .95rem var(--hf);letter-spacing:.08em;text-transform:uppercase}
+ul{list-style:none;padding:0;max-width:74ch;display:grid;gap:7px}
+li{position:relative;padding-left:22px}
+li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 8px var(--cy)}
+.fact{border-left:3px solid var(--cy);padding:6px 14px;color:var(--cy);font:600 1rem/1.45 var(--bf);max-width:70ch;background:rgba(0,229,255,.06);border-radius:0 8px 8px 0}
+.warn{border:1px solid var(--vio);background:rgba(10,16,51,.75);padding:9px 14px;border-radius:8px;font-size:.88rem;color:var(--mu);max-width:74ch}
+button{font:600 .95rem var(--bf);color:var(--tx);background:rgba(10,16,51,.8);border:1px solid var(--cy);border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;transition:.2s}
+button:hover{background:var(--cy);color:#050508}button.on{background:var(--vio);border-color:var(--vio);color:#fff}
+button:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.card{background:rgba(10,16,51,.85);border:1px solid rgba(138,43,226,.6);border-radius:10px;padding:14px;max-width:74ch;display:grid;gap:8px}
+.card h3{font:700 1.2rem var(--hf);color:var(--cy)}
+.tw{overflow-x:auto;max-width:100%}
+table{border-collapse:collapse;font-size:.92rem;background:rgba(10,16,51,.8);min-width:520px}
+th,td{border:1px solid rgba(138,43,226,.55);padding:7px 11px;text-align:left;vertical-align:top}
+th{color:var(--cy);font-family:var(--hf)}
+#nav{position:fixed;right:12px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:6px;align-items:center}
+#nav .d{width:13px;height:13px;min-height:0;padding:0;border-radius:50%;border:1px solid var(--cy);background:transparent;position:relative}
+#nav .d::after{content:"";position:absolute;inset:-6px}
+#nav .d.a{background:var(--cy);box-shadow:0 0 10px var(--cy)}
+#nav .b{width:36px;min-height:36px;padding:0;border-radius:50%}
+#fs{position:fixed;right:12px;top:8px;z-index:6;width:38px;min-height:38px;padding:0;border-radius:50%}
+#num{position:fixed;left:16px;top:12px;z-index:5;font:700 .95rem var(--hf);color:var(--mu)}
+#pr{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--vio),var(--cy));z-index:6;transition:width .5s}
+@media(max-width:600px){html,body{font-size:16px}section{padding:52px 50px 44px 16px}}
+@media(max-height:560px){#nav{gap:2px}#nav .b{width:30px;min-height:30px}}
+@media(prefers-reduced-motion:reduce){main{scroll-behavior:auto}*{transition:none!important}}
+#tm{position:fixed;left:50%;top:8px;transform:translateX(-50%);z-index:6;min-height:36px;padding:4px 16px;font-family:var(--hf)}
+#hint{position:fixed;left:16px;top:34px;z-index:5;font-size:.78rem;color:var(--mu)}
+#nb{position:fixed;left:12px;bottom:12px;z-index:9;min-height:38px;padding:4px 14px}
+#sp{position:fixed;left:0;right:0;bottom:0;z-index:8;background:rgba(10,16,51,.96);border-top:1px solid var(--vio);padding:14px 70px 14px 150px;font-size:.98rem;display:none;max-height:38vh;overflow:auto}
+#sp.show{display:block}
+@media(max-width:600px){#sp{padding:14px 56px 60px 16px}#hint{display:none}}
+</style></head><body>
+<canvas id="bg" aria-hidden="true"></canvas>
+<div id="pr"></div><div id="num"></div>
+<button id="fs" aria-label="Толық экран" title="Толық экран (F)">⛶</button>
+<nav id="nav" aria-label="Слайдтар"></nav>
+<button id="tm" aria-label="Таймер">▶ 7:00</button><div id="hint"></div><button id="nb" title="Баяндама мәтіні (N)">Баяндама</button><div id="sp" aria-live="polite"></div>
+<main id="m"></main>
+<script>
+const D=[{"k": "БӨЖ 14", "t": "Тәрбиелік іс-шаралар жоспары", "p": "Жоспар:", "l": ["1.1 Студенттермен жүргізілетін тәрбиелік іс-шаралар жоспары", "1.2 Студенттермен жүргізілетін тәрбиелік іс-шаралардың сценарийлері"], "s": 15, "v": "Армысыздар! Бұл БӨЖ тәрбиелік іс-шаралар жоспары мен сценарийлеріне арналған. Екі сұрақты қарастырамын: іс-шара жоспары және сценарий."}, {"t": "БӨЖ мақсаты мен тапсырма сипаты", "p": "Бұл БӨЖ барысында студент өз тобына арналған тәрбиелік іс-шаралар жоспарын құрады және бір іс-шараның сценарийін жазады.", "l": ["Іс-шара жоспарының құрылымын меңгеру", "Мақсатты нақты және өлшенетін етіп қою", "Сценарийді уақыт бойынша бөліп жазу", "Іс-шара нәтижесін бағалау жолын ұсыну"], "ex": "Мысал: нәтиже — 1 семестрлік жоспар (кесте) және «Академиялық адалдық» диспутының сценарийі.", "s": 30, "v": "БӨЖ нәтижесі — өз тобыма арналған бір семестрлік жоспар және бір іс-шараның сценарийі. Мақсат — құрылымды меңгеру, мақсатты нақты қою, сценарийді уақыт бойынша жазу және нәтижені бағалау."}, {"t": "Тәрбиелік іс-шара түрлері", "p": "Түрін таңдаңыз — әрқайсысында қысқаша түсінік және мысал бар.", "tabs": [["Кураторлық сағат", "Топпен жоспарлы кездесу: ақпарат беру, талқылау, мәселені шешу.", "Мысал: «Сессияға дайындық жоспары» — тайм-менеджмент әңгімесі."], ["Диспут", "Екі жақтың пікір айтысы арқылы сыни ойлауды дамыту.", "Мысал: «Көшіруге рұқсат беру — достыққа көмек пе?»"], ["Квест", "Командалық ойын: тапсырмаларды орындап, бағытпен жүру.", "Мысал: кампус бойынша «Университет тарихы» квесті."], ["Акция / волонтерлік", "Қоғамға пайдалы нақты іс-әрекет.", "Мысал: «Таза кампус» немесе кітап жинау акциясы."]], "s": 40, "v": "Іс-шара түрлері: кураторлық сағат, диспут, квест және акция. Мысалы, кураторлық сағатта сессияға дайындық жоспарын талқылаймыз, диспутта «Көшіруге рұқсат беру — достыққа көмек пе?» деген сұрақты қарастырамыз, ал акцияға «Таза кампус» жатады."}, {"t": "1.1 Жоспар не үшін керек және оның түрлері", "p": "Жоспар тәрбие жұмысын кездейсоқ емес, жүйелі әрі нәтижелі етеді: кім, не, қашан және қандай мақсатпен жасайтыны алдын ала белгілі болады.", "l": ["<b>Жылдық</b> — оқу жылына арналған негізгі бағыттар", "<b>Семестрлік</b> — айлар бойынша іс-шаралар", "<b>Айлық</b> — нақты күндер мен жауаптылар", "<b>Жеке іс-шара жоспары</b> — бір іс-шараның дайындығы"], "ex": "Мысал: жылдық жоспар — «5 бағыт», семестрлік — «әр айға 1 іс-шара», іс-шара жоспары — «диспутқа 2 апта дайындық».", "s": 25, "v": "Жоспар тәрбие жұмысын жүйелі етеді. Ол жылдық, семестрлік, айлық және жеке іс-шара жоспары болып бөлінеді. Мысалы, семестрлік жоспарға әр айға бір іс-шара енгіземіз."}, {"t": "1.1 Іс-шара жоспарының құрылымы", "tb": {"h": ["Бөлім", "Мазмұны", "Мысал"], "r": [["Мақсат", "Не үшін өткізіледі", "Академиялық адалдық мәдениетін қалыптастыру"], ["Міндеттер", "Мақсатқа жету қадамдары", "Ережемен таныстыру, жағдаят талқылау"], ["Мерзімі", "Күні мен уақыты", "Қазан, 3-апта, 45 минут"], ["Жауаптылар", "Кім ұйымдастырады", "Куратор, топ старостасы"], ["Күтілетін нәтиже", "Нені өзгертуді күтеміз", "Топтың 80%-ы ережені айта алады"]]}, "ex": "Мысал: бір жолды толтырып көріңіз — «Мақсат: топтағы өзара құрмет мәдениетін арттыру».", "s": 35, "v": "Жоспар бес бөлімнен тұрады: мақсат, міндеттер, мерзімі, жауаптылар және күтілетін нәтиже. Мысалы, мақсат — топтағы өзара құрмет мәдениетін арттыру, нәтиже — топтың 80 пайызы ережені айта алады."}, {"t": "1.1 Жоспарлау қадамдары", "l": ["<b>1.</b> Қажеттілікті анықтау (сауалнама, бақылау)", "<b>2.</b> Мақсат қою (SMART: нақты, өлшенетін, қол жетімді, өзекті, мерзімді)", "<b>3.</b> Бағыт пен форматты таңдау", "<b>4.</b> Ресурс пен жауаптыларды белгілеу"], "ex": "SMART мысалы: «Қазан айына дейін 1-курс тобының 80%-ы «Академиялық адалдық» диспутына қатысады.»", "s": 35, "v": "Жоспарлау бес қадамнан тұрады: қажеттілікті анықтау, мақсат қою, формат таңдау, ресурс белгілеу және бағалау. Мақсат SMART болуы керек, мысалы, қазан айына дейін топтың 80 пайызы диспутқа қатысады."}, {"t": "1.1 Үлгі жоспар: бір семестрлік топ жоспары", "tb": {"h": ["Ай", "Іс-шара", "Бағыты", "Жауаптысы"], "r": [["Қыркүйек", "«Танысу кеші»", "Бейімделу", "Куратор, староста"], ["Қазан", "«Академиялық адалдық» диспуты", "Интеллектуалдық", "Куратор"], ["Қараша", "«Таза кампус» акциясы", "Экологиялық, волонтерлік", "Студенттік кеңес"], ["Желтоқсан", "Тәуелсіздік күніне арналған жиын", "Азаматтық-патриоттық", "Топ белсенділері"], ["Қаңтар", "Семестр қорытындысы, рефлексия", "Бағалау", "Куратор"]]}, "ex": "Мысал: бұл кестені өз тобыңыздың қажеттілігіне қарай өзгертіп, 5–6 іс-шара жазыңыз.", "s": 40, "v": "Міне, бір семестрлік үлгі жоспар. Қыркүйекте танысу кеші, қазанда диспут, қарашада «Таза кампус» акциясы, желтоқсанда Тәуелсіздік күніне арналған жиын, қаңтарда қорытынды мен рефлексия. Әр іс-шараның бағыты мен жауаптысы көрсетілген."}, {"t": "1.2 Сценарий дегеніміз не?", "p": "Сценарий — іс-шараның басынан соңына дейінгі барысының жазбаша жоспары: кім, қашан, не істейді және не айтады.", "l": ["Атауы мен мақсаты", "Қатысушылар мен орны, құрал-жабдығы", "Барысы: уақыт бойынша әрекеттер", "Жүргізуші сөзі мен тапсырмалар"], "ex": "Мысал: «0–3 мин. Жүргізуші қонақтарды қарсы алып, тақырыпты таныстырады; экранда слайд көрсетіледі.»", "s": 30, "v": "Сценарий — іс-шараның басынан соңына дейінгі жазбаша барысы. Онда атауы, мақсаты, қатысушылар, құрал-жабдық, уақыт бойынша әрекеттер және рефлексия сұрақтары болады. Мысалы, 0–3 минутта жүргізуші қонақтарды қарсы алады."}, {"t": "1.2 Сценарийдің құрылымы", "p": "Кез келген сценарий үш бөлімнен тұрады: кіріспе, негізгі бөлім, қорытынды.", "tb": {"h": ["Бөлім", "Уақыт (45 мин)", "Мазмұны"], "r": [["Кіріспе", "5 мин", "Мотивация, мақсатты хабарлау, қызықтыратын сұрақ"], ["Негізгі бөлім", "30 мин", "Талқылау, топтық жұмыс, ойын немесе жағдаят"], ["Қорытынды", "10 мин", "Рефлексия, қорытынды сөз, байланыс"]]}, "ex": "Мысал: кіріспедегі сұрақ — «Сіз соңғы рет көшіргеніңіз туралы ойланған кезде не сезіндіңіз?»", "s": 30, "v": "Сценарий үш бөлімнен тұрады: кіріспе — 5 минут, негізгі бөлім — 30 минут, қорытынды — 10 минут. Мысалы, кіріспеде студенттерге қызықтыратын сұрақ қоямыз."}, {"t": "1.2 Үлгі сценарий 1: «Менің Отаным — Қазақстан»", "p": "Кураторлық сағат, 45 минут. Бағыты — азаматтық-патриоттық.", "tb": {"h": ["Уақыт", "Әрекет", "Мазмұны"], "r": [["0–5", "Кіріспе", "Жүргізуші сәлемдеседі; студенттер 3 сөз атайды: «Отан — бұл…»"], ["5–20", "Топтық жұмыс", "Топтар өз өңірінің бір танымал адамы мен жері туралы постер жасайды"], ["20–35", "Таныстыру", "Әр топ 2 минут сөйлейді"], ["35–45", "Рефлексия", "«Бүгін мен үшін ең маңыздысы…» сөйлемін аяқтау"]]}, "ex": "Мысал: «Отан — бұл…» сөзінен кейін ең жиі айтылған 3 сөзді тақтаға жазамыз.", "s": 35, "v": "Бірінші үлгі — «Менің Отаным — Қазақстан» кураторлық сағаты. Алдымен студенттер «Отан — бұл…» деген сөзді толықтырады, сосын топтар өз өңірі туралы постер жасайды, таныстырады және рефлексиямен аяқтайды."}, {"t": "1.2 Үлгі сценарий 2: «Академиялық адалдық» диспуты", "p": "Диспут, 45 минут. Бағыты — интеллектуалдық және рухани-адамгершілік.", "tb": {"h": ["Уақыт", "Әрекет", "Мазмұны"], "r": [["0–5", "Кіріспе", "Жағдаят: курстасың жұмысын көшіруге сұрайды"], ["5–10", "Топқа бөлу", "«Жақтаушылар» мен «қарсылар»"], ["10–35", "Пікір айтысы", "Әр жақ дәлел келтіреді, жүргізуші тәртіпті сақтайды"], ["35–45", "Қорытынды", "Ортақ ереже: топ үшін 3 тармақты келісім"]]}, "ex": "Мысал: топ келісімі — «Бір-біріне көмектесеміз, бірақ дайын жұмысты бермейміз».", "s": 35, "v": "Екінші үлгі — «Академиялық адалдық» диспуты. Жағдаят беріледі, студенттер екі жаққа бөлініп, дәлел келтіреді, соңында топ үш тармақтан тұратын ортақ келісімге келеді."}, {"t": "Іс-шараны талдау және бағалау критерийлері", "l": ["Мақсатқа сәйкестік — іс-шара мақсатқа қызмет етті ме?", "Қатысу белсенділігі — студенттердің қанша бөлігі белсенді болды?", "Ұйымдастыру сапасы — уақыт, орын, материал", "Нәтиже — студенттер не түсінді, не өзгертті?"], "ex": "Мысал: әр критерийге 1–5 балл қойып, жалпы балл 16-дан төмен болса, келесі жолы форматты өзгертеміз.", "s": 25, "v": "Іс-шара төрт критерий бойынша бағаланады: мақсатқа сәйкестік, қатысу белсенділігі, ұйымдастыру сапасы және нәтиже. Әрқайсысына 1–5 балл қоямыз."}, {"t": "БӨЖ тапсырмасы және қорытынды", "l": ["1. Бір семестрлік жоспар (кемінде 5 іс-шара) кесте түрінде", "2. Бір іс-шараның сценарийі (уақыт бойынша кесте)", "3. Іс-шараны бағалауға арналған 3–5 сұрақтан тұратын сауалнама", "4. Рәсімдеу және тапсыру талаптарын оқытушымен нақтылаңыз"], "ex": "Мысал тақырыптар: «Таза кампус» акциясы, «Академиялық адалдық» диспуты, «Менің Отаным — Қазақстан» кураторлық сағаты.", "s": 45, "v": "БӨЖ тапсырмасы төрт бөлімнен тұрады: бес іс-шарадан тұратын семестрлік жоспар, бір сценарий, 3–5 сұрақтан тұратын сауалнама және ресімдеу. Қорытынды: жақсы жоспар — нақты мақсаты мен бағалауы бар жоспар, жақсы сценарий — уақыт бойынша жазылған сценарий. Назарларыңызға рахмет!"}];
+const $=s=>document.querySelector(s),M=$('#m'),N=D.length;
+const ul=l=>l?'<ul>'+l.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'';
+M.innerHTML=D.map((s,i)=>{
+ if(s.k)return `<section><div class="mu">${s.k}</div><h1>${s.t}</h1>${s.p?'<p>'+s.p+'</p>':''}${ul(s.l)}<div class="row"><button id="go">Бастау</button></div></section>`;
+ let h=`<section><h2>${s.t}</h2>`;
+ if(s.p)h+=`<p>${s.p}</p>`;
+ h+=ul(s.l);
+ if(s.tabs)h+=`<div class="row" data-tb="${i}">${s.tabs.map((t,j)=>`<button data-j="${j}" class="${j?'':'on'}">${t[0]}</button>`).join('')}</div><div class="card" id="tc${i}" aria-live="polite"></div>`;
+ if(s.tb)h+=`<div class="tw"><table><tr>${s.tb.h.map(x=>'<th>'+x+'</th>').join('')}</tr>${s.tb.r.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')}</table></div>`;
+ if(s.ex)h+=`<p class="fact">${s.ex}</p>`;
+ if(s.n)h+=`<div class="warn">${s.n}</div>`;
+ return h+'</section>'}).join('');
+const S=[...M.children];
+function showTab(i,j){const t=D[i].tabs[j];$('#tc'+i).innerHTML=`<h3>${t[0]}</h3><p>${t[1]}</p><p class="fact">${t[2]}</p>`}
+D.forEach((s,i)=>s.tabs&&showTab(i,0));
+M.addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(!b)return;const r=b.parentNode;r.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');showTab(+r.dataset.tb,+b.dataset.j)});
+let cur=0;
+const nav=$('#nav');
+const mk=(t,l,f,c)=>{const b=document.createElement('button');b.textContent=t;b.className=c;b.setAttribute('aria-label',l);b.onclick=f;nav.append(b);return b};
+const go=i=>{S[Math.max(0,Math.min(N-1,i))].scrollIntoView()};
+mk('▲','Алдыңғы',()=>go(cur-1),'b');
+const dots=S.map((_,i)=>mk('','Слайд '+(i+1),()=>go(i),'d'));
+mk('▼','Келесі',()=>go(cur+1),'b');
+const g=$('#go');if(g)g.onclick=()=>go(1);
+addEventListener('keydown',e=>{if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}else if(e.key==='f'||e.key==='F')fs();else if(e.key==='n'||e.key==='N')sp.classList.toggle('show')});
+function fs(){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}}
+$('#fs').onclick=fs;
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){cur=S.indexOf(en.target);
+ dots.forEach((d,i)=>d.classList.toggle('a',i===cur));$('#num').textContent=String(cur+1).padStart(2,'0')+' / '+N;$('#pr').style.width=(cur+1)/N*100+'%';upd()}}),{root:M,threshold:.5});
+S.forEach(s=>io.observe(s));
+const sp=$('#sp');let cum=[],a=0;D.forEach(s=>{a+=s.s;cum.push(a)});
+function fmt(x){const b=Math.abs(x);return(x<0?'+':'')+Math.floor(b/60)+':'+String(b%60).padStart(2,'0')}
+function upd(){$('#hint').textContent='Слайд ~'+fmt(D[cur].s)+' · жалпы '+fmt(cum[cur])+'-ге дейін';sp.textContent=D[cur].v}
+let el=0,run=false,iv;const tmb=$('#tm');
+function rend(){const r=420-el;tmb.textContent=(run?'⏸ ':'▶ ')+fmt(r);tmb.classList.toggle('on',r<0)}
+tmb.onclick=()=>{if(run){clearInterval(iv);run=false}else{iv=setInterval(()=>{el++;rend()},1000);run=true}rend()};
+$('#nb').onclick=()=>sp.classList.toggle('show');
+upd();rend();
+const bg=$('#bg'),bx=bg.getContext('2d');let W,H;
+const P=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),v:.02+Math.random()*.05,r:Math.random()*1.5+.4}));
+function rs(){W=bg.width=innerWidth;H=bg.height=innerHeight}addEventListener('resize',rs);rs();
+function draw(t){const s=t/1000;bx.fillStyle='#050508';bx.fillRect(0,0,W,H);bx.strokeStyle='rgba(138,43,226,.45)';bx.lineWidth=.6;
+ for(let j=0;j<=12;j++){bx.beginPath();for(let i=0;i<=16;i++){const u=i/16,v=j/12,w=Math.sin(Math.hypot(u-.5,v-.5)*9-s*.8)*.012;const x=(u+w)*W,y=(v+w)*H;i?bx.lineTo(x,y):bx.moveTo(x,y)}bx.stroke()}
+ for(let i=0;i<=16;i++){bx.beginPath();for(let j=0;j<=12;j++){const u=i/16,v=j/12,w=Math.sin(Math.hypot(u-.5,v-.5)*9-s*.8)*.012;const x=(u+w)*W,y=(v+w)*H;j?bx.lineTo(x,y):bx.moveTo(x,y)}bx.stroke()}
+ bx.fillStyle='#fff';bx.globalAlpha=.7;for(const p of P){p.y-=p.v*.004;if(p.y<0)p.y=1;bx.beginPath();bx.arc(p.x*W,p.y*H,p.r,0,7);bx.fill()}
+ bx.globalAlpha=1;bx.fillStyle='rgba(5,5,8,.6)';bx.fillRect(0,0,W,H)}
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)draw(0);else{const L=t=>{if(!document.hidden)draw(t);requestAnimationFrame(L)};requestAnimationFrame(L)}
+</script></body></html>
