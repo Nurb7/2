@@ -1,105 +1,431 @@
 <!DOCTYPE html>
-<html lang="kk"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>БӨЖ 14. Тәрбиелік іс-шаралар жоспары</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@700&display=swap">
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Б-26-1м · English test (47 вопросов)</title>
+<meta name="claude:search" content="Интерактивный тест по английскому языку из 47 вопросов (группа Б-26-1м): ИКТ-лексика, second conditional, степени сравнения, quantifiers, social media, предлоги в математике. Варианты ответа, подсказки, режим без вариантов, разбор по-русски и итоговый экран с ошибками. Похож на квиз или тренажёр.">
 <style>
-:root{--bg:#050508;--navy:#0a1033;--vio:#8a2be2;--cy:#00e5ff;--tx:#e8eaf2;--mu:#b4b9cc;--hf:'Space Grotesk','Inter',system-ui,sans-serif;--bf:'Inter',system-ui,sans-serif}
-*{box-sizing:border-box;margin:0}
-html,body{height:100%;background:var(--bg);color:var(--tx);font:17px/1.55 var(--bf);overflow:hidden}
-#bg{position:fixed;inset:0;width:100%;height:100%;z-index:0}
-main{position:relative;z-index:1;height:100%;overflow-y:auto;scroll-snap-type:y mandatory;scroll-behavior:smooth}
-section{min-height:100%;scroll-snap-align:start;display:flex;flex-direction:column;justify-content:center;gap:12px;padding:56px 76px 48px 28px;max-width:1040px;margin:0 auto}
-h1,h2{font:700 clamp(1.5rem,3.6vw,2.6rem)/1.15 var(--hf);letter-spacing:-.01em}
-h1{font-size:clamp(1.9rem,5vw,3.6rem)}
-p{max-width:68ch}
-.mu{color:var(--cy);font:600 .95rem var(--hf);letter-spacing:.08em;text-transform:uppercase}
-ul{list-style:none;padding:0;max-width:74ch;display:grid;gap:7px}
-li{position:relative;padding-left:22px}
-li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 8px var(--cy)}
-.fact{border-left:3px solid var(--cy);padding:6px 14px;color:var(--cy);font:600 1rem/1.45 var(--bf);max-width:70ch;background:rgba(0,229,255,.06);border-radius:0 8px 8px 0}
-.warn{border:1px solid var(--vio);background:rgba(10,16,51,.75);padding:9px 14px;border-radius:8px;font-size:.88rem;color:var(--mu);max-width:74ch}
-button{font:600 .95rem var(--bf);color:var(--tx);background:rgba(10,16,51,.8);border:1px solid var(--cy);border-radius:999px;padding:9px 18px;min-height:44px;cursor:pointer;transition:.2s}
-button:hover{background:var(--cy);color:#050508}button.on{background:var(--vio);border-color:var(--vio);color:#fff}
-button:focus-visible{outline:3px solid var(--vio);outline-offset:3px}
-.row{display:flex;flex-wrap:wrap;gap:8px}
-.card{background:rgba(10,16,51,.85);border:1px solid rgba(138,43,226,.6);border-radius:10px;padding:14px;max-width:74ch;display:grid;gap:8px}
-.card h3{font:700 1.2rem var(--hf);color:var(--cy)}
-.tw{overflow-x:auto;max-width:100%}
-table{border-collapse:collapse;font-size:.92rem;background:rgba(10,16,51,.8);min-width:520px}
-th,td{border:1px solid rgba(138,43,226,.55);padding:7px 11px;text-align:left;vertical-align:top}
-th{color:var(--cy);font-family:var(--hf)}
-#nav{position:fixed;right:12px;top:50%;transform:translateY(-50%);z-index:5;display:flex;flex-direction:column;gap:6px;align-items:center}
-#nav .d{width:13px;height:13px;min-height:0;padding:0;border-radius:50%;border:1px solid var(--cy);background:transparent;position:relative}
-#nav .d::after{content:"";position:absolute;inset:-6px}
-#nav .d.a{background:var(--cy);box-shadow:0 0 10px var(--cy)}
-#nav .b{width:36px;min-height:36px;padding:0;border-radius:50%}
-#fs{position:fixed;right:12px;top:8px;z-index:6;width:38px;min-height:38px;padding:0;border-radius:50%}
-#num{position:fixed;left:16px;top:12px;z-index:5;font:700 .95rem var(--hf);color:var(--mu)}
-#pr{position:fixed;left:0;top:0;height:3px;width:0;background:linear-gradient(90deg,var(--vio),var(--cy));z-index:6;transition:width .5s}
-@media(max-width:600px){html,body{font-size:16px}section{padding:52px 50px 44px 16px}}
-@media(max-height:560px){#nav{gap:2px}#nav .b{width:30px;min-height:30px}}
-@media(prefers-reduced-motion:reduce){main{scroll-behavior:auto}*{transition:none!important}}
-#tm{position:fixed;left:50%;top:8px;transform:translateX(-50%);z-index:6;min-height:36px;padding:4px 16px;font-family:var(--hf)}
-#hint{position:fixed;left:16px;top:34px;z-index:5;font-size:.78rem;color:var(--mu)}
-#nb{position:fixed;left:12px;bottom:12px;z-index:9;min-height:38px;padding:4px 14px}
-#sp{position:fixed;left:0;right:0;bottom:0;z-index:8;background:rgba(10,16,51,.96);border-top:1px solid var(--vio);padding:14px 70px 14px 150px;font-size:.98rem;display:none;max-height:38vh;overflow:auto}
-#sp.show{display:block}
-@media(max-width:600px){#sp{padding:14px 56px 60px 16px}#hint{display:none}}
-</style></head><body>
-<canvas id="bg" aria-hidden="true"></canvas>
-<div id="pr"></div><div id="num"></div>
-<button id="fs" aria-label="Толық экран" title="Толық экран (F)">⛶</button>
-<nav id="nav" aria-label="Слайдтар"></nav>
-<button id="tm" aria-label="Таймер">▶ 7:00</button><div id="hint"></div><button id="nb" title="Баяндама мәтіні (N)">Баяндама</button><div id="sp" aria-live="polite"></div>
-<main id="m"></main>
+:root{
+  color-scheme: light;
+  --bg:#f1f8f6; --card:#ffffff; --text:#17302c; --muted:#6c807c;
+  --accent:#0e8f7e; --accent-strong:#0a7366; --accent-soft:#dff3ee; --on-accent:#ffffff;
+  --border:#cde2dd; --ok:#17783f; --ok-bg:#ddf4e5; --bad:#b92f2f; --bad-bg:#fde3e3;
+  --shadow:0 2px 10px rgba(14,80,70,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    color-scheme: dark;
+    --bg:#0e1a18; --card:#162624; --text:#e4f1ee; --muted:#93aaa5;
+    --accent:#2fc9b0; --accent-strong:#58dcc6; --accent-soft:#1b3b36; --on-accent:#08201c;
+    --border:#2a423e; --ok:#6fdc97; --ok-bg:#16402a; --bad:#ff8f8f; --bad-bg:#4a2020;
+    --shadow:0 2px 12px rgba(0,0,0,.4);
+  }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--text);
+  font-family:"Trebuchet MS",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:17px; line-height:1.5;
+}
+body::before{
+  content:""; position:fixed; inset:0 0 auto 0; height:env(safe-area-inset-top,0px);
+  background:var(--bg); z-index:30;
+}
+.wrap{
+  max-width:720px; margin:0 auto;
+  padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(28px + env(safe-area-inset-bottom,0px));
+}
+header.top{padding:6px 2px 12px}
+h1{font-family:Georgia,"Times New Roman",serif; font-size:1.55rem; line-height:1.2; margin:0 0 4px; color:var(--accent-strong)}
+.sub{margin:0; color:var(--muted); font-size:.92rem}
+
+.bar{
+  position:sticky; top:env(safe-area-inset-top,0px); z-index:40;
+  background:var(--bg); padding:8px 0 10px;
+  border-bottom:1px solid var(--border);
+}
+.bar-row{display:flex; align-items:center; gap:10px}
+.counter{flex:1; font-weight:700; font-size:1rem; white-space:nowrap}
+.track{height:8px; background:var(--accent-soft); border-radius:99px; overflow:hidden; margin:8px 0 0}
+.fill{height:100%; width:0; background:linear-gradient(90deg,var(--accent),var(--accent-strong)); border-radius:99px; transition:width .25s}
+
+button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:transparent}
+.btn{
+  min-height:46px; padding:8px 18px; border-radius:12px; border:1.5px solid var(--accent);
+  background:transparent; color:var(--accent-strong); font-weight:700;
+}
+.btn.primary{background:var(--accent); color:var(--on-accent)}
+.btn:disabled{opacity:.4; cursor:default}
+.btn.small{min-height:44px; font-size:.95rem}
+
+.mode{
+  display:flex; align-items:center; gap:12px; margin:12px 0;
+  background:var(--card); border:1px solid var(--border); border-radius:14px; padding:12px 14px;
+  min-height:52px; cursor:pointer; user-select:none;
+}
+.mode input{width:24px; height:24px; accent-color:var(--accent); flex:none}
+
+.card{
+  background:var(--card); border:1px solid var(--border); border-radius:18px;
+  padding:16px; box-shadow:var(--shadow);
+}
+.tag{
+  display:inline-block; font-size:.78rem; font-weight:700; letter-spacing:.03em; text-transform:uppercase;
+  color:var(--accent-strong); background:var(--accent-soft); border-radius:99px; padding:3px 12px; margin-bottom:10px;
+}
+.scene{
+  text-align:center; font-size:2.3rem; line-height:1.3; padding:10px 8px; margin-bottom:12px;
+  background:var(--accent-soft); border-radius:14px; letter-spacing:.12em; word-break:keep-all;
+}
+.q{font-size:1.18rem; font-weight:700; margin:0 0 4px; overflow-wrap:anywhere}
+.ru{color:var(--muted); font-size:.95rem; margin:0 0 14px; overflow-wrap:anywhere}
+.blank{display:inline-block; min-width:3.2ch; border-bottom:2px solid var(--accent); margin:0 2px; height:1em; vertical-align:-2px}
+
+.opts{display:grid; gap:10px; margin:0 0 12px}
+.opt{
+  display:flex; align-items:center; gap:12px; width:100%; text-align:left;
+  min-height:56px; padding:10px 14px; border-radius:14px;
+  background:var(--card); border:2px solid var(--border);
+  font-size:1.05rem; overflow-wrap:anywhere;
+}
+.opt .l{
+  flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center;
+  background:var(--accent-soft); color:var(--accent-strong); font-weight:700; font-size:.9rem;
+}
+.opt:not(:disabled):active{border-color:var(--accent); background:var(--accent-soft)}
+.opt:disabled{cursor:default}
+.opt.ok{background:var(--ok-bg); border-color:var(--ok); color:var(--ok)}
+.opt.bad{background:var(--bad-bg); border-color:var(--bad); color:var(--bad)}
+.opt.ok .l{background:var(--ok); color:var(--ok-bg)}
+.opt.bad .l{background:var(--bad); color:var(--bad-bg)}
+
+.actions{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:6px}
+.hint{
+  margin:8px 0 6px; padding:10px 14px; border-radius:12px;
+  background:var(--accent-soft); border-left:5px solid var(--accent); font-size:.98rem;
+}
+.res{margin-top:14px; border-radius:14px; padding:14px; border:1.5px solid var(--border); background:var(--bg)}
+.res.ok{border-color:var(--ok); background:var(--ok-bg)}
+.res.bad{border-color:var(--bad); background:var(--bad-bg)}
+.res .verdict{font-weight:700; font-size:1.05rem; margin:0 0 4px}
+.res.ok .verdict{color:var(--ok)} .res.bad .verdict{color:var(--bad)}
+.res p{margin:6px 0}
+.res .why{font-size:.98rem}
+.res .all{font-size:.93rem; color:var(--muted)}
+.res b{overflow-wrap:anywhere}
+
+.nav{display:flex; gap:10px}
+.nav .btn{flex:1}
+
+.score{font-family:Georgia,"Times New Roman",serif; font-size:3rem; font-weight:700; color:var(--accent-strong); margin:4px 0; text-align:center}
+.stats{text-align:center; color:var(--muted); margin:0 0 14px}
+h2{font-family:Georgia,"Times New Roman",serif; font-size:1.2rem; margin:18px 0 8px}
+.wlist{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.wlist li{
+  display:flex; align-items:center; gap:10px; justify-content:space-between;
+  background:var(--bad-bg); border-radius:12px; padding:10px 12px; font-size:.95rem; overflow-wrap:anywhere;
+}
+.wlist li span{flex:1; min-width:0}
+.allgood{padding:12px 14px; border-radius:12px; background:var(--ok-bg); color:var(--ok); font-weight:700}
+
+@media (max-width:420px){
+  body{font-size:16px}
+  .scene{font-size:2rem}
+  h1{font-size:1.35rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <h1>Б-26-1м · English test</h1>
+    <p class="sub">47 вопросов: лексика, грамматика, предлоги</p>
+  </header>
+
+  <div class="bar" id="bar">
+    <div class="bar-row">
+      <div class="counter" id="counter">Вопрос 1/47</div>
+      <button class="btn small" id="prev" type="button">Назад</button>
+      <button class="btn small primary" id="next" type="button">Дальше</button>
+    </div>
+    <div class="track" role="progressbar" aria-valuemin="1" aria-valuemax="47" aria-valuenow="1" id="track"><div class="fill" id="fill"></div></div>
+  </div>
+
+  <label class="mode" id="modeBox">
+    <input type="checkbox" id="recall">
+    <span>Режим без вариантов — вспоминайте ответ сами</span>
+  </label>
+
+  <main id="main"></main>
+</div>
+
 <script>
-const D=[{"k": "БӨЖ 14", "t": "Тәрбиелік іс-шаралар жоспары", "p": "Жоспар:", "l": ["1.1 Студенттермен жүргізілетін тәрбиелік іс-шаралар жоспары", "1.2 Студенттермен жүргізілетін тәрбиелік іс-шаралардың сценарийлері"], "s": 15, "v": "Армысыздар! Бұл БӨЖ тәрбиелік іс-шаралар жоспары мен сценарийлеріне арналған. Екі сұрақты қарастырамын: іс-шара жоспары және сценарий."}, {"t": "БӨЖ мақсаты мен тапсырма сипаты", "p": "Бұл БӨЖ барысында студент өз тобына арналған тәрбиелік іс-шаралар жоспарын құрады және бір іс-шараның сценарийін жазады.", "l": ["Іс-шара жоспарының құрылымын меңгеру", "Мақсатты нақты және өлшенетін етіп қою", "Сценарийді уақыт бойынша бөліп жазу", "Іс-шара нәтижесін бағалау жолын ұсыну"], "ex": "Мысал: нәтиже — 1 семестрлік жоспар (кесте) және «Академиялық адалдық» диспутының сценарийі.", "s": 30, "v": "БӨЖ нәтижесі — өз тобыма арналған бір семестрлік жоспар және бір іс-шараның сценарийі. Мақсат — құрылымды меңгеру, мақсатты нақты қою, сценарийді уақыт бойынша жазу және нәтижені бағалау."}, {"t": "Тәрбиелік іс-шара түрлері", "p": "Түрін таңдаңыз — әрқайсысында қысқаша түсінік және мысал бар.", "tabs": [["Кураторлық сағат", "Топпен жоспарлы кездесу: ақпарат беру, талқылау, мәселені шешу.", "Мысал: «Сессияға дайындық жоспары» — тайм-менеджмент әңгімесі."], ["Диспут", "Екі жақтың пікір айтысы арқылы сыни ойлауды дамыту.", "Мысал: «Көшіруге рұқсат беру — достыққа көмек пе?»"], ["Квест", "Командалық ойын: тапсырмаларды орындап, бағытпен жүру.", "Мысал: кампус бойынша «Университет тарихы» квесті."], ["Акция / волонтерлік", "Қоғамға пайдалы нақты іс-әрекет.", "Мысал: «Таза кампус» немесе кітап жинау акциясы."]], "s": 40, "v": "Іс-шара түрлері: кураторлық сағат, диспут, квест және акция. Мысалы, кураторлық сағатта сессияға дайындық жоспарын талқылаймыз, диспутта «Көшіруге рұқсат беру — достыққа көмек пе?» деген сұрақты қарастырамыз, ал акцияға «Таза кампус» жатады."}, {"t": "1.1 Жоспар не үшін керек және оның түрлері", "p": "Жоспар тәрбие жұмысын кездейсоқ емес, жүйелі әрі нәтижелі етеді: кім, не, қашан және қандай мақсатпен жасайтыны алдын ала белгілі болады.", "l": ["<b>Жылдық</b> — оқу жылына арналған негізгі бағыттар", "<b>Семестрлік</b> — айлар бойынша іс-шаралар", "<b>Айлық</b> — нақты күндер мен жауаптылар", "<b>Жеке іс-шара жоспары</b> — бір іс-шараның дайындығы"], "ex": "Мысал: жылдық жоспар — «5 бағыт», семестрлік — «әр айға 1 іс-шара», іс-шара жоспары — «диспутқа 2 апта дайындық».", "s": 25, "v": "Жоспар тәрбие жұмысын жүйелі етеді. Ол жылдық, семестрлік, айлық және жеке іс-шара жоспары болып бөлінеді. Мысалы, семестрлік жоспарға әр айға бір іс-шара енгіземіз."}, {"t": "1.1 Іс-шара жоспарының құрылымы", "tb": {"h": ["Бөлім", "Мазмұны", "Мысал"], "r": [["Мақсат", "Не үшін өткізіледі", "Академиялық адалдық мәдениетін қалыптастыру"], ["Міндеттер", "Мақсатқа жету қадамдары", "Ережемен таныстыру, жағдаят талқылау"], ["Мерзімі", "Күні мен уақыты", "Қазан, 3-апта, 45 минут"], ["Жауаптылар", "Кім ұйымдастырады", "Куратор, топ старостасы"], ["Күтілетін нәтиже", "Нені өзгертуді күтеміз", "Топтың 80%-ы ережені айта алады"]]}, "ex": "Мысал: бір жолды толтырып көріңіз — «Мақсат: топтағы өзара құрмет мәдениетін арттыру».", "s": 35, "v": "Жоспар бес бөлімнен тұрады: мақсат, міндеттер, мерзімі, жауаптылар және күтілетін нәтиже. Мысалы, мақсат — топтағы өзара құрмет мәдениетін арттыру, нәтиже — топтың 80 пайызы ережені айта алады."}, {"t": "1.1 Жоспарлау қадамдары", "l": ["<b>1.</b> Қажеттілікті анықтау (сауалнама, бақылау)", "<b>2.</b> Мақсат қою (SMART: нақты, өлшенетін, қол жетімді, өзекті, мерзімді)", "<b>3.</b> Бағыт пен форматты таңдау", "<b>4.</b> Ресурс пен жауаптыларды белгілеу"], "ex": "SMART мысалы: «Қазан айына дейін 1-курс тобының 80%-ы «Академиялық адалдық» диспутына қатысады.»", "s": 35, "v": "Жоспарлау бес қадамнан тұрады: қажеттілікті анықтау, мақсат қою, формат таңдау, ресурс белгілеу және бағалау. Мақсат SMART болуы керек, мысалы, қазан айына дейін топтың 80 пайызы диспутқа қатысады."}, {"t": "1.1 Үлгі жоспар: бір семестрлік топ жоспары", "tb": {"h": ["Ай", "Іс-шара", "Бағыты", "Жауаптысы"], "r": [["Қыркүйек", "«Танысу кеші»", "Бейімделу", "Куратор, староста"], ["Қазан", "«Академиялық адалдық» диспуты", "Интеллектуалдық", "Куратор"], ["Қараша", "«Таза кампус» акциясы", "Экологиялық, волонтерлік", "Студенттік кеңес"], ["Желтоқсан", "Тәуелсіздік күніне арналған жиын", "Азаматтық-патриоттық", "Топ белсенділері"], ["Қаңтар", "Семестр қорытындысы, рефлексия", "Бағалау", "Куратор"]]}, "ex": "Мысал: бұл кестені өз тобыңыздың қажеттілігіне қарай өзгертіп, 5–6 іс-шара жазыңыз.", "s": 40, "v": "Міне, бір семестрлік үлгі жоспар. Қыркүйекте танысу кеші, қазанда диспут, қарашада «Таза кампус» акциясы, желтоқсанда Тәуелсіздік күніне арналған жиын, қаңтарда қорытынды мен рефлексия. Әр іс-шараның бағыты мен жауаптысы көрсетілген."}, {"t": "1.2 Сценарий дегеніміз не?", "p": "Сценарий — іс-шараның басынан соңына дейінгі барысының жазбаша жоспары: кім, қашан, не істейді және не айтады.", "l": ["Атауы мен мақсаты", "Қатысушылар мен орны, құрал-жабдығы", "Барысы: уақыт бойынша әрекеттер", "Жүргізуші сөзі мен тапсырмалар"], "ex": "Мысал: «0–3 мин. Жүргізуші қонақтарды қарсы алып, тақырыпты таныстырады; экранда слайд көрсетіледі.»", "s": 30, "v": "Сценарий — іс-шараның басынан соңына дейінгі жазбаша барысы. Онда атауы, мақсаты, қатысушылар, құрал-жабдық, уақыт бойынша әрекеттер және рефлексия сұрақтары болады. Мысалы, 0–3 минутта жүргізуші қонақтарды қарсы алады."}, {"t": "1.2 Сценарийдің құрылымы", "p": "Кез келген сценарий үш бөлімнен тұрады: кіріспе, негізгі бөлім, қорытынды.", "tb": {"h": ["Бөлім", "Уақыт (45 мин)", "Мазмұны"], "r": [["Кіріспе", "5 мин", "Мотивация, мақсатты хабарлау, қызықтыратын сұрақ"], ["Негізгі бөлім", "30 мин", "Талқылау, топтық жұмыс, ойын немесе жағдаят"], ["Қорытынды", "10 мин", "Рефлексия, қорытынды сөз, байланыс"]]}, "ex": "Мысал: кіріспедегі сұрақ — «Сіз соңғы рет көшіргеніңіз туралы ойланған кезде не сезіндіңіз?»", "s": 30, "v": "Сценарий үш бөлімнен тұрады: кіріспе — 5 минут, негізгі бөлім — 30 минут, қорытынды — 10 минут. Мысалы, кіріспеде студенттерге қызықтыратын сұрақ қоямыз."}, {"t": "1.2 Үлгі сценарий 1: «Менің Отаным — Қазақстан»", "p": "Кураторлық сағат, 45 минут. Бағыты — азаматтық-патриоттық.", "tb": {"h": ["Уақыт", "Әрекет", "Мазмұны"], "r": [["0–5", "Кіріспе", "Жүргізуші сәлемдеседі; студенттер 3 сөз атайды: «Отан — бұл…»"], ["5–20", "Топтық жұмыс", "Топтар өз өңірінің бір танымал адамы мен жері туралы постер жасайды"], ["20–35", "Таныстыру", "Әр топ 2 минут сөйлейді"], ["35–45", "Рефлексия", "«Бүгін мен үшін ең маңыздысы…» сөйлемін аяқтау"]]}, "ex": "Мысал: «Отан — бұл…» сөзінен кейін ең жиі айтылған 3 сөзді тақтаға жазамыз.", "s": 35, "v": "Бірінші үлгі — «Менің Отаным — Қазақстан» кураторлық сағаты. Алдымен студенттер «Отан — бұл…» деген сөзді толықтырады, сосын топтар өз өңірі туралы постер жасайды, таныстырады және рефлексиямен аяқтайды."}, {"t": "1.2 Үлгі сценарий 2: «Академиялық адалдық» диспуты", "p": "Диспут, 45 минут. Бағыты — интеллектуалдық және рухани-адамгершілік.", "tb": {"h": ["Уақыт", "Әрекет", "Мазмұны"], "r": [["0–5", "Кіріспе", "Жағдаят: курстасың жұмысын көшіруге сұрайды"], ["5–10", "Топқа бөлу", "«Жақтаушылар» мен «қарсылар»"], ["10–35", "Пікір айтысы", "Әр жақ дәлел келтіреді, жүргізуші тәртіпті сақтайды"], ["35–45", "Қорытынды", "Ортақ ереже: топ үшін 3 тармақты келісім"]]}, "ex": "Мысал: топ келісімі — «Бір-біріне көмектесеміз, бірақ дайын жұмысты бермейміз».", "s": 35, "v": "Екінші үлгі — «Академиялық адалдық» диспуты. Жағдаят беріледі, студенттер екі жаққа бөлініп, дәлел келтіреді, соңында топ үш тармақтан тұратын ортақ келісімге келеді."}, {"t": "Іс-шараны талдау және бағалау критерийлері", "l": ["Мақсатқа сәйкестік — іс-шара мақсатқа қызмет етті ме?", "Қатысу белсенділігі — студенттердің қанша бөлігі белсенді болды?", "Ұйымдастыру сапасы — уақыт, орын, материал", "Нәтиже — студенттер не түсінді, не өзгертті?"], "ex": "Мысал: әр критерийге 1–5 балл қойып, жалпы балл 16-дан төмен болса, келесі жолы форматты өзгертеміз.", "s": 25, "v": "Іс-шара төрт критерий бойынша бағаланады: мақсатқа сәйкестік, қатысу белсенділігі, ұйымдастыру сапасы және нәтиже. Әрқайсысына 1–5 балл қоямыз."}, {"t": "БӨЖ тапсырмасы және қорытынды", "l": ["1. Бір семестрлік жоспар (кемінде 5 іс-шара) кесте түрінде", "2. Бір іс-шараның сценарийі (уақыт бойынша кесте)", "3. Іс-шараны бағалауға арналған 3–5 сұрақтан тұратын сауалнама", "4. Рәсімдеу және тапсыру талаптарын оқытушымен нақтылаңыз"], "ex": "Мысал тақырыптар: «Таза кампус» акциясы, «Академиялық адалдық» диспуты, «Менің Отаным — Қазақстан» кураторлық сағаты.", "s": 45, "v": "БӨЖ тапсырмасы төрт бөлімнен тұрады: бес іс-шарадан тұратын семестрлік жоспар, бір сценарий, 3–5 сұрақтан тұратын сауалнама және ресімдеу. Қорытынды: жақсы жоспар — нақты мақсаты мен бағалауы бар жоспар, жақсы сценарий — уақыт бойынша жазылған сценарий. Назарларыңызға рахмет!"}];
-const $=s=>document.querySelector(s),M=$('#m'),N=D.length;
-const ul=l=>l?'<ul>'+l.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'';
-M.innerHTML=D.map((s,i)=>{
- if(s.k)return `<section><div class="mu">${s.k}</div><h1>${s.t}</h1>${s.p?'<p>'+s.p+'</p>':''}${ul(s.l)}<div class="row"><button id="go">Бастау</button></div></section>`;
- let h=`<section><h2>${s.t}</h2>`;
- if(s.p)h+=`<p>${s.p}</p>`;
- h+=ul(s.l);
- if(s.tabs)h+=`<div class="row" data-tb="${i}">${s.tabs.map((t,j)=>`<button data-j="${j}" class="${j?'':'on'}">${t[0]}</button>`).join('')}</div><div class="card" id="tc${i}" aria-live="polite"></div>`;
- if(s.tb)h+=`<div class="tw"><table><tr>${s.tb.h.map(x=>'<th>'+x+'</th>').join('')}</tr>${s.tb.r.map(r=>'<tr>'+r.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')}</table></div>`;
- if(s.ex)h+=`<p class="fact">${s.ex}</p>`;
- if(s.n)h+=`<div class="warn">${s.n}</div>`;
- return h+'</section>'}).join('');
-const S=[...M.children];
-function showTab(i,j){const t=D[i].tabs[j];$('#tc'+i).innerHTML=`<h3>${t[0]}</h3><p>${t[1]}</p><p class="fact">${t[2]}</p>`}
-D.forEach((s,i)=>s.tabs&&showTab(i,0));
-M.addEventListener('click',e=>{const b=e.target.closest('[data-j]');if(!b)return;const r=b.parentNode;r.querySelectorAll('button').forEach(x=>x.classList.remove('on'));b.classList.add('on');showTab(+r.dataset.tb,+b.dataset.j)});
-let cur=0;
-const nav=$('#nav');
-const mk=(t,l,f,c)=>{const b=document.createElement('button');b.textContent=t;b.className=c;b.setAttribute('aria-label',l);b.onclick=f;nav.append(b);return b};
-const go=i=>{S[Math.max(0,Math.min(N-1,i))].scrollIntoView()};
-mk('▲','Алдыңғы',()=>go(cur-1),'b');
-const dots=S.map((_,i)=>mk('','Слайд '+(i+1),()=>go(i),'d'));
-mk('▼','Келесі',()=>go(cur+1),'b');
-const g=$('#go');if(g)g.onclick=()=>go(1);
-addEventListener('keydown',e=>{if(['ArrowDown','ArrowRight','PageDown',' '].includes(e.key)){e.preventDefault();go(cur+1)}else if(['ArrowUp','ArrowLeft','PageUp'].includes(e.key)){e.preventDefault();go(cur-1)}else if(e.key==='f'||e.key==='F')fs();else if(e.key==='n'||e.key==='N')sp.classList.toggle('show')});
-function fs(){try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}}
-$('#fs').onclick=fs;
-const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){cur=S.indexOf(en.target);
- dots.forEach((d,i)=>d.classList.toggle('a',i===cur));$('#num').textContent=String(cur+1).padStart(2,'0')+' / '+N;$('#pr').style.width=(cur+1)/N*100+'%';upd()}}),{root:M,threshold:.5});
-S.forEach(s=>io.observe(s));
-const sp=$('#sp');let cum=[],a=0;D.forEach(s=>{a+=s.s;cum.push(a)});
-function fmt(x){const b=Math.abs(x);return(x<0?'+':'')+Math.floor(b/60)+':'+String(b%60).padStart(2,'0')}
-function upd(){$('#hint').textContent='Слайд ~'+fmt(D[cur].s)+' · жалпы '+fmt(cum[cur])+'-ге дейін';sp.textContent=D[cur].v}
-let el=0,run=false,iv;const tmb=$('#tm');
-function rend(){const r=420-el;tmb.textContent=(run?'⏸ ':'▶ ')+fmt(r);tmb.classList.toggle('on',r<0)}
-tmb.onclick=()=>{if(run){clearInterval(iv);run=false}else{iv=setInterval(()=>{el++;rend()},1000);run=true}rend()};
-$('#nb').onclick=()=>sp.classList.toggle('show');
-upd();rend();
-const bg=$('#bg'),bx=bg.getContext('2d');let W,H;
-const P=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),v:.02+Math.random()*.05,r:Math.random()*1.5+.4}));
-function rs(){W=bg.width=innerWidth;H=bg.height=innerHeight}addEventListener('resize',rs);rs();
-function draw(t){const s=t/1000;bx.fillStyle='#050508';bx.fillRect(0,0,W,H);bx.strokeStyle='rgba(138,43,226,.45)';bx.lineWidth=.6;
- for(let j=0;j<=12;j++){bx.beginPath();for(let i=0;i<=16;i++){const u=i/16,v=j/12,w=Math.sin(Math.hypot(u-.5,v-.5)*9-s*.8)*.012;const x=(u+w)*W,y=(v+w)*H;i?bx.lineTo(x,y):bx.moveTo(x,y)}bx.stroke()}
- for(let i=0;i<=16;i++){bx.beginPath();for(let j=0;j<=12;j++){const u=i/16,v=j/12,w=Math.sin(Math.hypot(u-.5,v-.5)*9-s*.8)*.012;const x=(u+w)*W,y=(v+w)*H;j?bx.lineTo(x,y):bx.moveTo(x,y)}bx.stroke()}
- bx.fillStyle='#fff';bx.globalAlpha=.7;for(const p of P){p.y-=p.v*.004;if(p.y<0)p.y=1;bx.beginPath();bx.arc(p.x*W,p.y*H,p.r,0,7);bx.fill()}
- bx.globalAlpha=1;bx.fillStyle='rgba(5,5,8,.6)';bx.fillRect(0,0,W,H)}
-if(matchMedia('(prefers-reduced-motion:reduce)').matches)draw(0);else{const L=t=>{if(!document.hidden)draw(t);requestAnimationFrame(L)};requestAnimationFrame(L)}
-</script></body></html>
+(function(){
+"use strict";
+
+/* [№, вопрос (дословно из файла), перевод, эмодзи-подсказка, основной ответ, все подходящие (строка), 3 неверных, объяснение] */
+var D = [
+[1,"Complete the sentence: You need broadband to ____ from the internet.","Нужен широкополосный интернет, чтобы ____ файлы из сети.","💻🌐⬇️","download","download (files)",["upload","delete","print"],"download — «скачивать». Широкополосный интернет нужен, чтобы быстро скачивать файлы из сети. Upload — наоборот, загружать в сеть."],
+[2,"Complete the sentence: When I finish my homework I often ___ looking for cheap holidays.","Закончив уроки, я часто ___ в поисках дешёвых путёвок.","🏄‍♂️🌐🏖️","surf the net","surf the net",["ride the net","swim the web","sail the net"],"surf the net — устойчивое выражение: «сидеть в интернете, бродить по сайтам». Другие глаголы с the net так не сочетаются."],
+[3,"Complete the sentence: __ the “edit” __ if you want to modify a document.","__ кнопку «Редактировать» __, если нужно изменить документ.","🖱️✏️📄","Click … button","Click … button",["Close … window","Save … folder","Delete … file"],"Конструкция Click the … button — «нажмите кнопку …». Чтобы изменить документ, нужно нажать кнопку edit."],
+[4,"Complete the sentence: You need to ___ if you need to check your e-mails.","Чтобы проверить почту, нужно ___.","🧑‍💻🔑📧","log in","log in / sign in",["log out","shut down","back up"],"log in (sign in) — войти в аккаунт. Чтобы проверить почту, сначала входят в систему; log out — наоборот, выйти."],
+[5,"Complete the sentence: It is safer to __ if you want to protect your system from viruses.","Безопаснее ___, если хотите защитить систему от вирусов.","🛡️🦠💻","install antivirus software","install antivirus software",["delete antivirus software","download unknown files","open spam e-mails"],"От вирусов защищает антивирус: install antivirus software — установить антивирусную программу. Остальные действия, наоборот, опасны."],
+[6,"Complete the sentence: A laptop works on a battery _____","Ноутбук работает от аккумулятора _____","💻🔋🔌","without being plugged in","without being plugged in (so you can use it anywhere)",["only if it is plugged in","when the battery is removed","without needing any software"],"Смысл аккумулятора: ноутбук работает without being plugged in — без подключения к розетке, поэтому им можно пользоваться где угодно."],
+[7,"Complete the sentence: You can’t receive e-mails ____","Нельзя получать письма ____","📧📵🌐","if you are offline","if you are offline / without an internet connection",["if you are online","if you have a fast connection","when you are connected to Wi-Fi"],"Письма приходят через интернет, поэтому без сети их не получить: if you are offline = without an internet connection."],
+[8,"Complete the sentence: If the rainforests are cut down, ____","Если вырубят тропические леса, ____","🌴🪓🦜","many animals will lose their habitat","many animals will lose their habitat",["many animals would lose their habitat","many animals lost their habitat","many animals have lost their habitat"],"First conditional (реальное условие): If + Present Simple (are cut down), … will + глагол. Would и прошедшее время здесь не подходят."],
+[9,"Complete the sentence: When Brad want to video chat with his friends he uses the ___ on his computer.","Когда Брэд хочет созвониться по видео с друзьями, он использует ___ на компьютере.","🧑‍💻📹👫","webcam","webcam",["keyboard","printer","scanner"],"webcam — веб-камера, она нужна для видеочата. Клавиатура, принтер и сканер видео не передают."],
+[10,"Complete the sentence: Brad saves all his files on a ___ which he keeps in the drawer of his desk.","Брэд хранит все файлы на ___, который лежит в ящике его стола.","💾📁🗄️","memory stick","memory stick / USB flash drive",["monitor","headset","printer"],"memory stick (USB flash drive) — флешка. Файлы можно сохранить на ней и хранить в ящике стола."],
+[11,"Complete the sentence: Brad has got a laptop which he takes to work, but he can go online in any room in his house because of the ____ he has in the living room.","У Брэда есть ноутбук, который он берёт на работу, но выйти в сеть он может в любой комнате благодаря ____ в гостиной.","📶🏠🛋️","wireless router","wireless router / Wi-Fi router",["memory stick","webcam","speaker"],"wireless router (Wi-Fi router) раздаёт интернет по дому без проводов, поэтому сеть доступна в любой комнате."],
+
+[12,"Complete the second conditional sentence with the correct verb: You exam results would be much better if you _____ a bit harder.","Результаты экзамена были бы намного лучше, если бы вы ___ чуть усерднее.","📝🎓📚","worked","worked / studied",["work","would work","have worked"],"Second conditional: If + Past Simple (worked / studied), … would + глагол. В if-части would не ставится."],
+[13,"Complete the second conditional sentence with the correct verb: If you moved to a new city, you ____ friends really quickly.","Если бы вы переехали в новый город, вы очень быстро ___ друзей.","🏙️🧳🤝","would make","would make",["make","will make","made"],"Second conditional: If + Past Simple (moved), в главной части would + глагол: you would make friends."],
+[14,"Complete the second conditional sentence with the correct verb: Would she remember me if I ____ in touch after so many years.","Вспомнит ли она меня, если я ___ с ней связь спустя столько лет?","🤔📞👋","got","got",["get","would get","will get"],"В if-части second conditional стоит Past Simple: if I got in touch (get in touch — связаться)."],
+[15,"Complete the second conditional sentence with the correct verb: Homelessness wouldn’t be such a big problem if the government ____ more help.","Бездомность не была бы такой большой проблемой, если бы правительство ___ больше помощи.","🏚️🏛️🤲","provided","provided / gave",["provides","would provide","will give"],"В if-части — Past Simple: provided (gave). Главная часть уже содержит wouldn’t be."],
+[16,"Complete the second conditional sentence with the correct verb: If I told you the truth, you _____ me","Если бы я сказал тебе правду, ты бы мне ___","🤥🙅‍♂️👂","wouldn’t believe","wouldn’t believe",["won’t believe","don’t believe","didn’t believe"],"If I told (Past Simple) → в главной части would / wouldn’t + глагол: you wouldn’t believe me."],
+
+[17,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. The Hobbit is ______(short) book than The Lord of the Rings.","«Хоббит» — более короткая книга, чем «Властелин колец».","🐱📏📖","a shorter","a shorter",["the shortest","a more short","a short"],"Короткое прилагательное: short → shorter + than. Артикль a, потому что book в единственном числе."],
+[18,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. What is _________(expensive) thing you’ve ever bought?","Какая самая дорогая вещь из всех, что вы покупали?","💸🛍️🏷️","the most expensive","the most expensive",["the expensive","more expensive","the more expensive"],"Превосходная степень длинного прилагательного: the most + adjective → the most expensive."],
+[19,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. My new TV has ________(bad) picture than my old one.","У моего нового телевизора картинка хуже, чем у старого.","📺👎🌫️","a worse","a worse",["a badder","a more bad","the worst"],"Неправильная форма: bad → worse → the worst. Сравнение с than → worse; артикль a, так как picture в ед. числе."],
+[20,"Complete the sentence. Use the comparative or superlative form: ____(hot) desert of all is the Sahara and it’s in Africa","Самая жаркая из всех пустынь — Сахара, она в Африке.","🏜️🔥🌍","The hottest","The hottest",["The hotter","The most hot","The hotest"],"Короткое прилагательное в превосходной степени: the + -est, конечная согласная удваивается: hot → the hottest."],
+[21,"Complete the sentence. Use the comparative or superlative form: Who is _____(talkative) person in your family?","Кто в вашей семье самый разговорчивый?","🗣️👨‍👩‍👧‍👦🐱","the most talkative","the most talkative",["the talkativest","more talkative","the more talkative"],"talkative — длинное прилагательное (3 слога): превосходная степень the most talkative."],
+[22,"Complete the sentence. Use the comparative or superlative form: What is ____ (dangerous) animal in the world?","Какое животное в мире самое опасное?","🦈🐍🌍","the most dangerous","the most dangerous",["the dangerousest","more dangerous","the most danger"],"dangerous — длинное прилагательное: the most dangerous."],
+[23,"Complete the sentence. Use the comparative or superlative form: Is this ____ (cold) city in the Europe?","Это самый холодный город в Европе?","🥶🏙️🗺️","the coldest","the coldest",["the colder","the most cold","colder"],"cold — короткое прилагательное; превосходная степень: the coldest."],
+[24,"Complete the sentence. Use the comparative or superlative form: Who is ____ (popular) singer in your country?","Кто самый популярный певец в вашей стране?","🎤⭐🌟","the most popular","the most popular",["the popularest","more popular","the more popular"],"popular — длинное прилагательное: the most popular."],
+[25,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. Today’s comedies are __________(funny) than comedies in the past.","Сегодняшние комедии смешнее, чем комедии прошлого.","🎭😂🎬","funnier","funnier",["funnyer","more funnier","the funniest"],"funny оканчивается на -y: y меняется на i и добавляется -er: funnier + than."],
+[26,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. Who do you think is ________(good) actor in Hollywood?","Как вы думаете, кто лучший актёр Голливуда?","🎬🏆🌟","the best","the best",["the goodest","the most good","better"],"Неправильная форма: good → better → the best. Здесь нужна превосходная степень: the best."],
+[27,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. Johnny Depp is ____(attractive) now than when he was younger.","Джонни Депп сейчас привлекательнее, чем в молодости.","😎🎬📅","more attractive","more attractive",["attractiver","the most attractive","more attractively"],"attractive — длинное прилагательное; сравнительная степень: more attractive + than."],
+[28,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. I’m (good) now than yesterday.","Мне сейчас лучше, чем вчера.","🤒➡️😀","better","better",["gooder","more good","the best"],"Неправильная форма: good → better. Сравнение с than: I’m better now than yesterday."],
+[29,"Complete the sentence. Use the comparative or superlative form: He thinks, Chinese is ____(difficult) language in the world","Он считает, что китайский — самый трудный язык в мире.","🇨🇳🈶📚","the most difficult","the most difficult",["the difficultest","more difficult","the more difficult"],"difficult — длинное прилагательное: превосходная степень the most difficult."],
+[30,"Complete the sentence. Use the comparative or superlative form: Valencia played ____ (bad) than Real Madrid yesterday","Вчера «Валенсия» сыграла хуже, чем «Реал Мадрид».","⚽🇪🇸👎","worse","worse",["badder","worst","more bad"],"Неправильная форма: bad → worse → worst. Есть than — значит, сравнительная степень: worse."],
+
+[31,"Choose the right variant: We haven’t got ____ sugar.","Выберите вариант: У нас нет ___ сахара.","🍚🚫🥄","any","any",["some","many","a few"],"sugar — неисчисляемое существительное. В отрицательном предложении используется any."],
+[32,"Choose the right variant: There are _____ books on the shelf.","Выберите вариант: На полке ___ книг.","📚📚🗄️","some","some / a lot of / many",["much","a little","any"],"books — исчисляемое во множественном числе: some, a lot of, many. Much и a little — только с неисчисляемыми; any в утверждении не ставится."],
+[33,"Choose the right variant: We have got ____ carrots in the fridge.","Выберите вариант: В холодильнике у нас ___ морковки.","🥕🥕🧊","some","some / a few",["much","a little","any"],"carrots — исчисляемое мн. число: some или a few. Much и a little — для неисчисляемых; any — для вопросов и отрицаний."],
+[34,"Choose the right variant: There is _____ milk in the bottle.","Выберите вариант: В бутылке ___ молока.","🥛🍼🐄","a little","a little / some",["a few","many","any"],"milk — неисчисляемое: a little (немного) или some. A few и many — только с исчисляемыми; any в утверждении не ставится."],
+[35,"Complete the sentence with the quantifiers: Unfortunately, there are ____ tablets at school, so we don’t often use them.","К сожалению, в школе ___ планшетов, поэтому мы редко ими пользуемся.","📱🏫😕","few","few",["little","much","any"],"tablets — исчисляемое мн. число, смысл отрицательный («к сожалению … редко используем»): few — «мало». Little — для неисчисляемых."],
+[36,"Complete the sentence with the quantifiers: There aren’t ____ interactive whiteboards in our school.","В нашей школе нет ___ интерактивных досок.","🏫🧑‍🏫🖥️","many","many",["much","a little","little"],"whiteboards — исчисляемое мн. число; в отрицательном предложении — many. Much, little, a little — для неисчисляемых."],
+[37,"Complete the sentence with the quantifiers: ____ people here have no free time at the weekend.","___ людей здесь не имеют свободного времени на выходных.","👥⏳🚫","Many","Many / Some",["Much","A little","Any"],"people — исчисляемое мн. число: Many / Some people. Much и a little — с неисчисляемыми."],
+[38,"Complete the sentence with the quantifiers: ____ of my friends have got phones.","___ моих друзей имеют телефоны.","👫📱📱","Most","Most / All",["Much","A little","Little"],"friends — исчисляемое мн. число: Most / All of my friends — «большинство / все». Much, little, a little — для неисчисляемых."],
+[39,"Complete the sentence with the quantifiers: Do you prefer tea or coffee? I like them ____","Что вы предпочитаете, чай или кофе? Мне нравятся ____","☕🍵😋","both","both",["either","neither","none"],"both — «оба, и то и другое»: I like them both. Either и neither относятся к выбору одного из двух."],
+
+[40,"Complete the sentence: She needs to _____ her profile because she has just got married.","Ей нужно ___ профиль, потому что она недавно вышла замуж.","💍👰🧑‍💻","update","update / change",["block","follow","download"],"update / change a profile — обновить или изменить профиль: после замужества меняются фамилия и статус."],
+[41,"Complete the sentence: I had to ____ on that post because it made me really angry.","Мне пришлось ___ под этим постом, потому что он меня разозлил.","😠💬📱","comment","comment",["subscribe","upload","download"],"comment on a post — оставить комментарий под постом. Subscribe и upload по смыслу не подходят."],
+[42,"Complete the sentence: If you receive a lot of spam emails, you probably need to ____ a new account.","Если вам приходит много спама, вероятно, нужно ___ новую учётную запись.","📧🗑️➕","open","open / create",["delete","upload","comment"],"open / create an account — открыть или создать аккаунт. Delete a new account не имеет смысла: нового аккаунта ещё нет."],
+[43,"Complete the sentence: If I made a video clip of myself, I wouldn’t ____ it to YouTube.","Если бы я снял видеоклип о себе, я бы не ___ его на YouTube.","🎬📤▶️","upload","upload",["download","comment","subscribe"],"upload — загружать в интернет (на YouTube); download — скачивать. Конструкция second conditional: wouldn’t + глагол."],
+[44,"Complete the sentence: I only ____ to a few YouTube channels because I haven’t got time to watch all the videos.","Я ___ только на несколько каналов YouTube, потому что нет времени смотреть все видео.","▶️🔔📺","subscribe","subscribe",["upload","comment","update"],"subscribe to a channel — подписаться на канал. Глагол употребляется с предлогом to."],
+
+[45,"Choose the correct preposition: The set of real numbers consists ___ all positive numbers.","Множество действительных чисел состоит ___ всех положительных чисел.","🔢➕➖","of","of",["from","to","by"],"consist of — «состоять из» (устойчивое сочетание глагола с предлогом of)."],
+[46,"Choose the correct preposition: The drawing of the number line may be extended ____ the right and left.","Рисунок числовой прямой можно продолжить ___ вправо и влево.","📏➡️⬅️","to","to",["of","at","by"],"extend to the right / left — продолжить вправо / влево; направление выражается предлогом to."],
+[47,"Choose the correct preposition: Every rational number corresponds _ appoint on the number line.","Каждому рациональному числу соответствует точка на числовой прямой.","🔢📍📏","to","to",["of","at","from"],"correspond to — «соответствовать чему-либо» (глагол + предлог to)."]
+];
+
+var GROUPS = [[1,11,"ИКТ-лексика"],[12,16,"Second conditional"],[17,30,"Comparatives / Superlatives"],[31,39,"Quantifiers"],[40,44,"Social media"],[45,47,"Prepositions (math)"]];
+var N = D.length; /* 47 */
+
+function groupOf(n){
+  for(var i=0;i<GROUPS.length;i++){ if(n>=GROUPS[i][0] && n<=GROUPS[i][1]) return GROUPS[i][2]; }
+  return "";
+}
+function rng(seed){ /* mulberry32 */
+  var a = seed >>> 0;
+  return function(){
+    a = (a + 0x6D2B79F5) >>> 0;
+    var t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/* Подготовка вопросов с детерминированным перемешиванием */
+var Q = D.map(function(r){
+  var opts = [r[4]].concat(r[6]);
+  var rand = rng(r[0] * 2654435761 + 12345);
+  for(var i=opts.length-1;i>0;i--){
+    var j = Math.floor(rand()*(i+1));
+    var t = opts[i]; opts[i] = opts[j]; opts[j] = t;
+  }
+  return {n:r[0], q:r[1], ru:r[2], emoji:r[3], correct:r[4], all:r[5], opts:opts, correctIdx:opts.indexOf(r[4]), why:r[7], group:groupOf(r[0])};
+});
+
+/* Состояние — только в переменных */
+var S = Q.map(function(){ return {chosen:null, revealed:false, hint:false}; });
+var cur = 0, view = "q";
+
+var $main = document.getElementById("main");
+var $counter = document.getElementById("counter");
+var $fill = document.getElementById("fill");
+var $track = document.getElementById("track");
+var $prev = document.getElementById("prev");
+var $next = document.getElementById("next");
+var $recall = document.getElementById("recall");
+
+function esc(s){
+  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+}
+function withBlanks(s){
+  return esc(s).replace(/_+/g,'<span class="blank"></span>');
+}
+function plural(n){
+  var m10 = n % 10, m100 = n % 100;
+  if(m10===1 && m100!==11) return "символ";
+  if(m10>=2 && m10<=4 && (m100<10 || m100>=20)) return "символа";
+  return "символов";
+}
+function hintText(q){
+  var c = q.correct, len = c.length;
+  var k = len<=3 ? 1 : (len<=6 ? 2 : 3);
+  var pre = c.slice(0,k).replace(/\s+$/,"");
+  return "ответ начинается на «" + pre + "…», " + len + " " + plural(len);
+}
+function isAnswered(i){ return S[i].chosen!==null || S[i].revealed; }
+
+function renderBar(){
+  if(view==="sum"){
+    $counter.textContent = "Итог";
+    $fill.style.width = "100%";
+    $track.setAttribute("aria-valuenow", String(N));
+    $prev.disabled = false;
+    $next.disabled = true;
+    $next.textContent = "Итог";
+  } else {
+    $counter.textContent = "Вопрос " + (cur+1) + "/" + N;
+    $fill.style.width = ((cur+1)/N*100).toFixed(2) + "%";
+    $track.setAttribute("aria-valuenow", String(cur+1));
+    $prev.disabled = cur===0;
+    $next.disabled = false;
+    $next.textContent = cur===N-1 ? "Итог" : "Дальше";
+  }
+}
+
+function renderQuestion(){
+  var q = Q[cur], st = S[cur];
+  var answered = isAnswered(cur);
+  var recall = $recall.checked && !answered;
+  var h = '<section class="card" aria-live="polite">';
+  h += '<span class="tag">' + esc(q.group) + ' · №' + q.n + '</span>';
+  h += '<div class="scene" aria-hidden="true">' + esc(q.emoji) + '</div>';
+  h += '<p class="q" lang="en">' + withBlanks(q.q) + '</p>';
+  h += '<p class="ru">' + withBlanks(q.ru) + '</p>';
+
+  if(!recall){
+    h += '<div class="opts" role="group" aria-label="Варианты ответа">';
+    for(var i=0;i<q.opts.length;i++){
+      var cls = "opt";
+      if(answered){
+        if(i===q.correctIdx) cls += " ok";
+        else if(i===st.chosen) cls += " bad";
+      }
+      h += '<button type="button" class="' + cls + '" data-act="pick" data-i="' + i + '"' + (answered ? ' disabled' : '') + '>';
+      h += '<span class="l">' + String.fromCharCode(65+i) + '</span><span lang="en">' + esc(q.opts[i]) + '</span></button>';
+    }
+    h += '</div>';
+  }
+
+  if(st.hint){
+    h += '<div class="hint">💡 Подсказка: ' + esc(hintText(q)) + '</div>';
+  }
+  if(!answered){
+    h += '<div class="actions">';
+    if(!st.hint) h += '<button type="button" class="btn" data-act="hint">💡 Подсказка</button>';
+    if(recall) h += '<button type="button" class="btn primary" data-act="reveal">Показать ответ</button>';
+    h += '</div>';
+  }
+
+  if(answered){
+    var ok = st.chosen!==null && st.chosen===q.correctIdx;
+    var cls2 = st.chosen===null ? "" : (ok ? " ok" : " bad");
+    var verdict = st.chosen===null ? "Ответ показан" : (ok ? "✓ Верно" : "✗ Неверно");
+    h += '<div class="res' + cls2 + '">';
+    h += '<p class="verdict">' + verdict + '</p>';
+    h += '<p>Правильный ответ: <b lang="en">' + esc(q.correct) + '</b></p>';
+    h += '<p class="why">' + esc(q.why) + '</p>';
+    h += '<p class="all">Все подходящие ответы: <span lang="en">' + esc(q.all) + '</span></p>';
+    h += '</div>';
+  }
+  h += '</section>';
+  $main.innerHTML = h;
+}
+
+function stats(){
+  var score=0, answered=0, revealedOnly=0, wrong=[];
+  for(var i=0;i<N;i++){
+    var st = S[i];
+    if(st.chosen!==null){
+      answered++;
+      if(st.chosen===Q[i].correctIdx) score++; else wrong.push(i);
+    } else if(st.revealed){
+      answered++; revealedOnly++;
+    }
+  }
+  return {score:score, answered:answered, revealedOnly:revealedOnly, wrong:wrong};
+}
+
+function renderSummary(){
+  var s = stats();
+  var h = '<section class="card">';
+  h += '<div class="score">' + s.score + ' / ' + N + '</div>';
+  h += '<p class="stats">Отвечено: ' + s.answered + ' из ' + N;
+  if(s.revealedOnly) h += ' · ответов без вариантов (не входят в счёт): ' + s.revealedOnly;
+  h += '</p>';
+  h += '<h2>Вопросы с ошибками</h2>';
+  if(s.wrong.length===0){
+    h += '<div class="allgood">' + (s.answered===0 ? 'Пока нет ответов — вернитесь к вопросам.' : 'Ошибок нет!') + '</div>';
+  } else {
+    h += '<ul class="wlist">';
+    for(var k=0;k<s.wrong.length;k++){
+      var i = s.wrong[k], q = Q[i], st = S[i];
+      h += '<li><span><b>№' + q.n + '</b> · ' + esc(q.group) + '<br>Ваш ответ: <span lang="en">' + esc(q.opts[st.chosen]) + '</span> · правильно: <b lang="en">' + esc(q.correct) + '</b></span>';
+      h += '<button type="button" class="btn small" data-act="open" data-i="' + i + '">Открыть</button></li>';
+    }
+    h += '</ul>';
+  }
+  h += '<div class="actions" style="margin-top:16px"><button type="button" class="btn primary" data-act="restart">Начать заново</button></div>';
+  h += '</section>';
+  $main.innerHTML = h;
+}
+
+function render(){
+  renderBar();
+  if(view==="sum") renderSummary(); else renderQuestion();
+}
+function toTop(){ window.scrollTo(0,0); }
+
+$main.addEventListener("click", function(e){
+  var el = e.target.closest("[data-act]");
+  if(!el || el.disabled) return;
+  var act = el.getAttribute("data-act");
+  if(act==="pick"){
+    if(isAnswered(cur)) return;
+    S[cur].chosen = parseInt(el.getAttribute("data-i"),10);
+    render();
+  } else if(act==="hint"){
+    S[cur].hint = true; render();
+  } else if(act==="reveal"){
+    S[cur].revealed = true; render();
+  } else if(act==="open"){
+    cur = parseInt(el.getAttribute("data-i"),10); view = "q"; render(); toTop();
+  } else if(act==="restart"){
+    S = Q.map(function(){ return {chosen:null, revealed:false, hint:false}; });
+    cur = 0; view = "q"; render(); toTop();
+  }
+});
+$prev.addEventListener("click", function(){
+  if(view==="sum"){ view = "q"; cur = N-1; }
+  else if(cur>0){ cur--; }
+  render(); toTop();
+});
+$next.addEventListener("click", function(){
+  if(view==="sum") return;
+  if(cur<N-1){ cur++; } else { view = "sum"; }
+  render(); toTop();
+});
+$recall.addEventListener("change", function(){ if(view==="q") render(); });
+
+render();
+})();
+</script>
+</body>
+</html>
