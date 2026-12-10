@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Б-26-1м · English test (47 вопросов)</title>
-<meta name="claude:search" content="Интерактивный тест по английскому языку из 47 вопросов (группа Б-26-1м): ИКТ-лексика, second conditional, степени сравнения, quantifiers, social media, предлоги в математике. Варианты ответа, подсказки, режим без вариантов, разбор по-русски и итоговый экран с ошибками. Похож на квиз или тренажёр.">
+<title>Б-26-1м · English test (грамматика, 31 вопрос)</title>
+<meta name="claude:search" content="Интерактивный тест по грамматике английского языка из 31 вопроса (группа Б-26-1м): second conditional, степени сравнения, quantifiers, предлоги в математике. Варианты ответа, подсказки, режим без вариантов, разбор по-русски и итоговый экран с ошибками. Похож на квиз или тренажёр.">
 <style>
 :root{
   color-scheme: light;
@@ -40,7 +40,6 @@ body::before{
 header.top{padding:6px 2px 12px}
 h1{font-family:Georgia,"Times New Roman",serif; font-size:1.55rem; line-height:1.2; margin:0 0 4px; color:var(--accent-strong)}
 .sub{margin:0; color:var(--muted); font-size:.92rem}
-
 .bar{
   position:sticky; top:env(safe-area-inset-top,0px); z-index:40;
   background:var(--bg); padding:8px 0 10px;
@@ -50,7 +49,6 @@ h1{font-family:Georgia,"Times New Roman",serif; font-size:1.55rem; line-height:1
 .counter{flex:1; font-weight:700; font-size:1rem; white-space:nowrap}
 .track{height:8px; background:var(--accent-soft); border-radius:99px; overflow:hidden; margin:8px 0 0}
 .fill{height:100%; width:0; background:linear-gradient(90deg,var(--accent),var(--accent-strong)); border-radius:99px; transition:width .25s}
-
 button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:transparent}
 .btn{
   min-height:46px; padding:8px 18px; border-radius:12px; border:1.5px solid var(--accent);
@@ -59,14 +57,12 @@ button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:
 .btn.primary{background:var(--accent); color:var(--on-accent)}
 .btn:disabled{opacity:.4; cursor:default}
 .btn.small{min-height:44px; font-size:.95rem}
-
 .mode{
   display:flex; align-items:center; gap:12px; margin:12px 0;
   background:var(--card); border:1px solid var(--border); border-radius:14px; padding:12px 14px;
   min-height:52px; cursor:pointer; user-select:none;
 }
 .mode input{width:24px; height:24px; accent-color:var(--accent); flex:none}
-
 .card{
   background:var(--card); border:1px solid var(--border); border-radius:18px;
   padding:16px; box-shadow:var(--shadow);
@@ -82,7 +78,6 @@ button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:
 .q{font-size:1.18rem; font-weight:700; margin:0 0 4px; overflow-wrap:anywhere}
 .ru{color:var(--muted); font-size:.95rem; margin:0 0 14px; overflow-wrap:anywhere}
 .blank{display:inline-block; min-width:3.2ch; border-bottom:2px solid var(--accent); margin:0 2px; height:1em; vertical-align:-2px}
-
 .opts{display:grid; gap:10px; margin:0 0 12px}
 .opt{
   display:flex; align-items:center; gap:12px; width:100%; text-align:left;
@@ -100,7 +95,6 @@ button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:
 .opt.bad{background:var(--bad-bg); border-color:var(--bad); color:var(--bad)}
 .opt.ok .l{background:var(--ok); color:var(--ok-bg)}
 .opt.bad .l{background:var(--bad); color:var(--bad-bg)}
-
 .actions{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:6px}
 .hint{
   margin:8px 0 6px; padding:10px 14px; border-radius:12px;
@@ -115,10 +109,6 @@ button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:
 .res .why{font-size:.98rem}
 .res .all{font-size:.93rem; color:var(--muted)}
 .res b{overflow-wrap:anywhere}
-
-.nav{display:flex; gap:10px}
-.nav .btn{flex:1}
-
 .score{font-family:Georgia,"Times New Roman",serif; font-size:3rem; font-weight:700; color:var(--accent-strong); margin:4px 0; text-align:center}
 .stats{text-align:center; color:var(--muted); margin:0 0 14px}
 h2{font-family:Georgia,"Times New Roman",serif; font-size:1.2rem; margin:18px 0 8px}
@@ -129,7 +119,6 @@ h2{font-family:Georgia,"Times New Roman",serif; font-size:1.2rem; margin:18px 0 
 }
 .wlist li span{flex:1; min-width:0}
 .allgood{padding:12px 14px; border-radius:12px; background:var(--ok-bg); color:var(--ok); font-weight:700}
-
 @media (max-width:420px){
   body{font-size:16px}
   .scene{font-size:2rem}
@@ -141,16 +130,16 @@ h2{font-family:Georgia,"Times New Roman",serif; font-size:1.2rem; margin:18px 0 
 <div class="wrap">
   <header class="top">
     <h1>Б-26-1м · English test</h1>
-    <p class="sub">47 вопросов: лексика, грамматика, предлоги</p>
+    <p class="sub">31 вопрос: только грамматика</p>
   </header>
 
   <div class="bar" id="bar">
     <div class="bar-row">
-      <div class="counter" id="counter">Вопрос 1/47</div>
+      <div class="counter" id="counter">Вопрос 1/31</div>
       <button class="btn small" id="prev" type="button">Назад</button>
       <button class="btn small primary" id="next" type="button">Дальше</button>
     </div>
-    <div class="track" role="progressbar" aria-valuemin="1" aria-valuemax="47" aria-valuenow="1" id="track"><div class="fill" id="fill"></div></div>
+    <div class="track" role="progressbar" aria-valuemin="1" aria-valuemax="31" aria-valuenow="1" id="track"><div class="fill" id="fill"></div></div>
   </div>
 
   <label class="mode" id="modeBox">
@@ -165,20 +154,8 @@ h2{font-family:Georgia,"Times New Roman",serif; font-size:1.2rem; margin:18px 0 
 (function(){
 "use strict";
 
-/* [№, вопрос (дословно из файла), перевод, эмодзи-подсказка, основной ответ, все подходящие (строка), 3 неверных, объяснение] */
+/* [исх.№, вопрос, перевод, эмодзи, основной ответ, все подходящие, 3 неверных, объяснение] */
 var D = [
-[1,"Complete the sentence: You need broadband to ____ from the internet.","Нужен широкополосный интернет, чтобы ____ файлы из сети.","💻🌐⬇️","download","download (files)",["upload","delete","print"],"download — «скачивать». Широкополосный интернет нужен, чтобы быстро скачивать файлы из сети. Upload — наоборот, загружать в сеть."],
-[2,"Complete the sentence: When I finish my homework I often ___ looking for cheap holidays.","Закончив уроки, я часто ___ в поисках дешёвых путёвок.","🏄‍♂️🌐🏖️","surf the net","surf the net",["ride the net","swim the web","sail the net"],"surf the net — устойчивое выражение: «сидеть в интернете, бродить по сайтам». Другие глаголы с the net так не сочетаются."],
-[3,"Complete the sentence: __ the “edit” __ if you want to modify a document.","__ кнопку «Редактировать» __, если нужно изменить документ.","🖱️✏️📄","Click … button","Click … button",["Close … window","Save … folder","Delete … file"],"Конструкция Click the … button — «нажмите кнопку …». Чтобы изменить документ, нужно нажать кнопку edit."],
-[4,"Complete the sentence: You need to ___ if you need to check your e-mails.","Чтобы проверить почту, нужно ___.","🧑‍💻🔑📧","log in","log in / sign in",["log out","shut down","back up"],"log in (sign in) — войти в аккаунт. Чтобы проверить почту, сначала входят в систему; log out — наоборот, выйти."],
-[5,"Complete the sentence: It is safer to __ if you want to protect your system from viruses.","Безопаснее ___, если хотите защитить систему от вирусов.","🛡️🦠💻","install antivirus software","install antivirus software",["delete antivirus software","download unknown files","open spam e-mails"],"От вирусов защищает антивирус: install antivirus software — установить антивирусную программу. Остальные действия, наоборот, опасны."],
-[6,"Complete the sentence: A laptop works on a battery _____","Ноутбук работает от аккумулятора _____","💻🔋🔌","without being plugged in","without being plugged in (so you can use it anywhere)",["only if it is plugged in","when the battery is removed","without needing any software"],"Смысл аккумулятора: ноутбук работает without being plugged in — без подключения к розетке, поэтому им можно пользоваться где угодно."],
-[7,"Complete the sentence: You can’t receive e-mails ____","Нельзя получать письма ____","📧📵🌐","if you are offline","if you are offline / without an internet connection",["if you are online","if you have a fast connection","when you are connected to Wi-Fi"],"Письма приходят через интернет, поэтому без сети их не получить: if you are offline = without an internet connection."],
-[8,"Complete the sentence: If the rainforests are cut down, ____","Если вырубят тропические леса, ____","🌴🪓🦜","many animals will lose their habitat","many animals will lose their habitat",["many animals would lose their habitat","many animals lost their habitat","many animals have lost their habitat"],"First conditional (реальное условие): If + Present Simple (are cut down), … will + глагол. Would и прошедшее время здесь не подходят."],
-[9,"Complete the sentence: When Brad want to video chat with his friends he uses the ___ on his computer.","Когда Брэд хочет созвониться по видео с друзьями, он использует ___ на компьютере.","🧑‍💻📹👫","webcam","webcam",["keyboard","printer","scanner"],"webcam — веб-камера, она нужна для видеочата. Клавиатура, принтер и сканер видео не передают."],
-[10,"Complete the sentence: Brad saves all his files on a ___ which he keeps in the drawer of his desk.","Брэд хранит все файлы на ___, который лежит в ящике его стола.","💾📁🗄️","memory stick","memory stick / USB flash drive",["monitor","headset","printer"],"memory stick (USB flash drive) — флешка. Файлы можно сохранить на ней и хранить в ящике стола."],
-[11,"Complete the sentence: Brad has got a laptop which he takes to work, but he can go online in any room in his house because of the ____ he has in the living room.","У Брэда есть ноутбук, который он берёт на работу, но выйти в сеть он может в любой комнате благодаря ____ в гостиной.","📶🏠🛋️","wireless router","wireless router / Wi-Fi router",["memory stick","webcam","speaker"],"wireless router (Wi-Fi router) раздаёт интернет по дому без проводов, поэтому сеть доступна в любой комнате."],
-
 [12,"Complete the second conditional sentence with the correct verb: You exam results would be much better if you _____ a bit harder.","Результаты экзамена были бы намного лучше, если бы вы ___ чуть усерднее.","📝🎓📚","worked","worked / studied",["work","would work","have worked"],"Second conditional: If + Past Simple (worked / studied), … would + глагол. В if-части would не ставится."],
 [13,"Complete the second conditional sentence with the correct verb: If you moved to a new city, you ____ friends really quickly.","Если бы вы переехали в новый город, вы очень быстро ___ друзей.","🏙️🧳🤝","would make","would make",["make","will make","made"],"Second conditional: If + Past Simple (moved), в главной части would + глагол: you would make friends."],
 [14,"Complete the second conditional sentence with the correct verb: Would she remember me if I ____ in touch after so many years.","Вспомнит ли она меня, если я ___ с ней связь спустя столько лет?","🤔📞👋","got","got",["get","would get","will get"],"В if-части second conditional стоит Past Simple: if I got in touch (get in touch — связаться)."],
@@ -210,25 +187,19 @@ var D = [
 [38,"Complete the sentence with the quantifiers: ____ of my friends have got phones.","___ моих друзей имеют телефоны.","👫📱📱","Most","Most / All",["Much","A little","Little"],"friends — исчисляемое мн. число: Most / All of my friends — «большинство / все». Much, little, a little — для неисчисляемых."],
 [39,"Complete the sentence with the quantifiers: Do you prefer tea or coffee? I like them ____","Что вы предпочитаете, чай или кофе? Мне нравятся ____","☕🍵😋","both","both",["either","neither","none"],"both — «оба, и то и другое»: I like them both. Either и neither относятся к выбору одного из двух."],
 
-[40,"Complete the sentence: She needs to _____ her profile because she has just got married.","Ей нужно ___ профиль, потому что она недавно вышла замуж.","💍👰🧑‍💻","update","update / change",["block","follow","download"],"update / change a profile — обновить или изменить профиль: после замужества меняются фамилия и статус."],
-[41,"Complete the sentence: I had to ____ on that post because it made me really angry.","Мне пришлось ___ под этим постом, потому что он меня разозлил.","😠💬📱","comment","comment",["subscribe","upload","download"],"comment on a post — оставить комментарий под постом. Subscribe и upload по смыслу не подходят."],
-[42,"Complete the sentence: If you receive a lot of spam emails, you probably need to ____ a new account.","Если вам приходит много спама, вероятно, нужно ___ новую учётную запись.","📧🗑️➕","open","open / create",["delete","upload","comment"],"open / create an account — открыть или создать аккаунт. Delete a new account не имеет смысла: нового аккаунта ещё нет."],
-[43,"Complete the sentence: If I made a video clip of myself, I wouldn’t ____ it to YouTube.","Если бы я снял видеоклип о себе, я бы не ___ его на YouTube.","🎬📤▶️","upload","upload",["download","comment","subscribe"],"upload — загружать в интернет (на YouTube); download — скачивать. Конструкция second conditional: wouldn’t + глагол."],
-[44,"Complete the sentence: I only ____ to a few YouTube channels because I haven’t got time to watch all the videos.","Я ___ только на несколько каналов YouTube, потому что нет времени смотреть все видео.","▶️🔔📺","subscribe","subscribe",["upload","comment","update"],"subscribe to a channel — подписаться на канал. Глагол употребляется с предлогом to."],
-
 [45,"Choose the correct preposition: The set of real numbers consists ___ all positive numbers.","Множество действительных чисел состоит ___ всех положительных чисел.","🔢➕➖","of","of",["from","to","by"],"consist of — «состоять из» (устойчивое сочетание глагола с предлогом of)."],
 [46,"Choose the correct preposition: The drawing of the number line may be extended ____ the right and left.","Рисунок числовой прямой можно продолжить ___ вправо и влево.","📏➡️⬅️","to","to",["of","at","by"],"extend to the right / left — продолжить вправо / влево; направление выражается предлогом to."],
 [47,"Choose the correct preposition: Every rational number corresponds _ appoint on the number line.","Каждому рациональному числу соответствует точка на числовой прямой.","🔢📍📏","to","to",["of","at","from"],"correspond to — «соответствовать чему-либо» (глагол + предлог to)."]
 ];
 
-var GROUPS = [[1,11,"ИКТ-лексика"],[12,16,"Second conditional"],[17,30,"Comparatives / Superlatives"],[31,39,"Quantifiers"],[40,44,"Social media"],[45,47,"Prepositions (math)"]];
-var N = D.length; /* 47 */
+var GROUPS = [[12,16,"Second conditional"],[17,30,"Comparatives / Superlatives"],[31,39,"Quantifiers"],[45,47,"Prepositions (math)"]];
+var N = D.length; /* 31 */
 
 function groupOf(n){
   for(var i=0;i<GROUPS.length;i++){ if(n>=GROUPS[i][0] && n<=GROUPS[i][1]) return GROUPS[i][2]; }
   return "";
 }
-function rng(seed){ /* mulberry32 */
+function rng(seed){
   var a = seed >>> 0;
   return function(){
     a = (a + 0x6D2B79F5) >>> 0;
@@ -239,18 +210,16 @@ function rng(seed){ /* mulberry32 */
   };
 }
 
-/* Подготовка вопросов с детерминированным перемешиванием */
-var Q = D.map(function(r){
+var Q = D.map(function(r, idx){
   var opts = [r[4]].concat(r[6]);
   var rand = rng(r[0] * 2654435761 + 12345);
   for(var i=opts.length-1;i>0;i--){
     var j = Math.floor(rand()*(i+1));
     var t = opts[i]; opts[i] = opts[j]; opts[j] = t;
   }
-  return {n:r[0], q:r[1], ru:r[2], emoji:r[3], correct:r[4], all:r[5], opts:opts, correctIdx:opts.indexOf(r[4]), why:r[7], group:groupOf(r[0])};
+  return {n:idx+1, q:r[1], ru:r[2], emoji:r[3], correct:r[4], all:r[5], opts:opts, correctIdx:opts.indexOf(r[4]), why:r[7], group:groupOf(r[0])};
 });
 
-/* Состояние — только в переменных */
 var S = Q.map(function(){ return {chosen:null, revealed:false, hint:false}; });
 var cur = 0, view = "q";
 
