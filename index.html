@@ -1,400 +1,81 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-<meta charset="utf-8">
+<!doctype html><html lang="kk"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Б-26-1м · English test (грамматика, 31 вопрос)</title>
-<meta name="claude:search" content="Интерактивный тест по грамматике английского языка из 31 вопроса (группа Б-26-1м): second conditional, степени сравнения, quantifiers, предлоги в математике. Варианты ответа, подсказки, режим без вариантов, разбор по-русски и итоговый экран с ошибками. Похож на квиз или тренажёр.">
+<title>Педагогика тесті</title>
+<meta name="claude:search" content="Педагогика пәні бойынша емтиханға дайындалуға арналған тест-тренажёр. Сұрақтар жауап санына қарай топтастырылған, әр сұраққа төрт ұқсас нұсқа («Үштен көп» тобында үш нұсқа) беріледі, соңында пайыздық нәтиже мен қателер тізімі шығады. Quiz, тест, экзамен.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Noto+Serif:wght@600&display=swap" rel="stylesheet">
 <style>
-:root{
-  color-scheme: light;
-  --bg:#f1f8f6; --card:#ffffff; --text:#17302c; --muted:#6c807c;
-  --accent:#0e8f7e; --accent-strong:#0a7366; --accent-soft:#dff3ee; --on-accent:#ffffff;
-  --border:#cde2dd; --ok:#17783f; --ok-bg:#ddf4e5; --bad:#b92f2f; --bad-bg:#fde3e3;
-  --shadow:0 2px 10px rgba(14,80,70,.08);
-}
-@media (prefers-color-scheme: dark){
-  :root{
-    color-scheme: dark;
-    --bg:#0e1a18; --card:#162624; --text:#e4f1ee; --muted:#93aaa5;
-    --accent:#2fc9b0; --accent-strong:#58dcc6; --accent-soft:#1b3b36; --on-accent:#08201c;
-    --border:#2a423e; --ok:#6fdc97; --ok-bg:#16402a; --bad:#ff8f8f; --bad-bg:#4a2020;
-    --shadow:0 2px 12px rgba(0,0,0,.4);
-  }
-}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{
-  margin:0; background:var(--bg); color:var(--text);
-  font-family:"Trebuchet MS",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  font-size:17px; line-height:1.5;
-}
-body::before{
-  content:""; position:fixed; inset:0 0 auto 0; height:env(safe-area-inset-top,0px);
-  background:var(--bg); z-index:30;
-}
-.wrap{
-  max-width:720px; margin:0 auto;
-  padding:calc(12px + env(safe-area-inset-top,0px)) 14px calc(28px + env(safe-area-inset-bottom,0px));
-}
-header.top{padding:6px 2px 12px}
-h1{font-family:Georgia,"Times New Roman",serif; font-size:1.55rem; line-height:1.2; margin:0 0 4px; color:var(--accent-strong)}
-.sub{margin:0; color:var(--muted); font-size:.92rem}
-.bar{
-  position:sticky; top:env(safe-area-inset-top,0px); z-index:40;
-  background:var(--bg); padding:8px 0 10px;
-  border-bottom:1px solid var(--border);
-}
-.bar-row{display:flex; align-items:center; gap:10px}
-.counter{flex:1; font-weight:700; font-size:1rem; white-space:nowrap}
-.track{height:8px; background:var(--accent-soft); border-radius:99px; overflow:hidden; margin:8px 0 0}
-.fill{height:100%; width:0; background:linear-gradient(90deg,var(--accent),var(--accent-strong)); border-radius:99px; transition:width .25s}
-button{font:inherit; color:inherit; cursor:pointer; -webkit-tap-highlight-color:transparent}
-.btn{
-  min-height:46px; padding:8px 18px; border-radius:12px; border:1.5px solid var(--accent);
-  background:transparent; color:var(--accent-strong); font-weight:700;
-}
-.btn.primary{background:var(--accent); color:var(--on-accent)}
-.btn:disabled{opacity:.4; cursor:default}
-.btn.small{min-height:44px; font-size:.95rem}
-.mode{
-  display:flex; align-items:center; gap:12px; margin:12px 0;
-  background:var(--card); border:1px solid var(--border); border-radius:14px; padding:12px 14px;
-  min-height:52px; cursor:pointer; user-select:none;
-}
-.mode input{width:24px; height:24px; accent-color:var(--accent); flex:none}
-.card{
-  background:var(--card); border:1px solid var(--border); border-radius:18px;
-  padding:16px; box-shadow:var(--shadow);
-}
-.tag{
-  display:inline-block; font-size:.78rem; font-weight:700; letter-spacing:.03em; text-transform:uppercase;
-  color:var(--accent-strong); background:var(--accent-soft); border-radius:99px; padding:3px 12px; margin-bottom:10px;
-}
-.scene{
-  text-align:center; font-size:2.3rem; line-height:1.3; padding:10px 8px; margin-bottom:12px;
-  background:var(--accent-soft); border-radius:14px; letter-spacing:.12em; word-break:keep-all;
-}
-.q{font-size:1.18rem; font-weight:700; margin:0 0 4px; overflow-wrap:anywhere}
-.ru{color:var(--muted); font-size:.95rem; margin:0 0 14px; overflow-wrap:anywhere}
-.blank{display:inline-block; min-width:3.2ch; border-bottom:2px solid var(--accent); margin:0 2px; height:1em; vertical-align:-2px}
-.opts{display:grid; gap:10px; margin:0 0 12px}
-.opt{
-  display:flex; align-items:center; gap:12px; width:100%; text-align:left;
-  min-height:56px; padding:10px 14px; border-radius:14px;
-  background:var(--card); border:2px solid var(--border);
-  font-size:1.05rem; overflow-wrap:anywhere;
-}
-.opt .l{
-  flex:none; width:30px; height:30px; border-radius:50%; display:grid; place-items:center;
-  background:var(--accent-soft); color:var(--accent-strong); font-weight:700; font-size:.9rem;
-}
-.opt:not(:disabled):active{border-color:var(--accent); background:var(--accent-soft)}
-.opt:disabled{cursor:default}
-.opt.ok{background:var(--ok-bg); border-color:var(--ok); color:var(--ok)}
-.opt.bad{background:var(--bad-bg); border-color:var(--bad); color:var(--bad)}
-.opt.ok .l{background:var(--ok); color:var(--ok-bg)}
-.opt.bad .l{background:var(--bad); color:var(--bad-bg)}
-.actions{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:6px}
-.hint{
-  margin:8px 0 6px; padding:10px 14px; border-radius:12px;
-  background:var(--accent-soft); border-left:5px solid var(--accent); font-size:.98rem;
-}
-.res{margin-top:14px; border-radius:14px; padding:14px; border:1.5px solid var(--border); background:var(--bg)}
-.res.ok{border-color:var(--ok); background:var(--ok-bg)}
-.res.bad{border-color:var(--bad); background:var(--bad-bg)}
-.res .verdict{font-weight:700; font-size:1.05rem; margin:0 0 4px}
-.res.ok .verdict{color:var(--ok)} .res.bad .verdict{color:var(--bad)}
-.res p{margin:6px 0}
-.res .why{font-size:.98rem}
-.res .all{font-size:.93rem; color:var(--muted)}
-.res b{overflow-wrap:anywhere}
-.score{font-family:Georgia,"Times New Roman",serif; font-size:3rem; font-weight:700; color:var(--accent-strong); margin:4px 0; text-align:center}
-.stats{text-align:center; color:var(--muted); margin:0 0 14px}
-h2{font-family:Georgia,"Times New Roman",serif; font-size:1.2rem; margin:18px 0 8px}
-.wlist{list-style:none; margin:0; padding:0; display:grid; gap:8px}
-.wlist li{
-  display:flex; align-items:center; gap:10px; justify-content:space-between;
-  background:var(--bad-bg); border-radius:12px; padding:10px 12px; font-size:.95rem; overflow-wrap:anywhere;
-}
-.wlist li span{flex:1; min-width:0}
-.allgood{padding:12px 14px; border-radius:12px; background:var(--ok-bg); color:var(--ok); font-weight:700}
-@media (max-width:420px){
-  body{font-size:16px}
-  .scene{font-size:2rem}
-  h1{font-size:1.35rem}
-}
-</style>
-</head>
-<body>
-<div class="wrap">
-  <header class="top">
-    <h1>Б-26-1м · English test</h1>
-    <p class="sub">31 вопрос: только грамматика</p>
-  </header>
-
-  <div class="bar" id="bar">
-    <div class="bar-row">
-      <div class="counter" id="counter">Вопрос 1/31</div>
-      <button class="btn small" id="prev" type="button">Назад</button>
-      <button class="btn small primary" id="next" type="button">Дальше</button>
-    </div>
-    <div class="track" role="progressbar" aria-valuemin="1" aria-valuemax="31" aria-valuenow="1" id="track"><div class="fill" id="fill"></div></div>
-  </div>
-
-  <label class="mode" id="modeBox">
-    <input type="checkbox" id="recall">
-    <span>Режим без вариантов — вспоминайте ответ сами</span>
-  </label>
-
-  <main id="main"></main>
-</div>
-
-<script>
-(function(){
-"use strict";
-
-/* [исх.№, вопрос, перевод, эмодзи, основной ответ, все подходящие, 3 неверных, объяснение] */
-var D = [
-[12,"Complete the second conditional sentence with the correct verb: You exam results would be much better if you _____ a bit harder.","Результаты экзамена были бы намного лучше, если бы вы ___ чуть усерднее.","📝🎓📚","worked","worked / studied",["work","would work","have worked"],"Second conditional: If + Past Simple (worked / studied), … would + глагол. В if-части would не ставится."],
-[13,"Complete the second conditional sentence with the correct verb: If you moved to a new city, you ____ friends really quickly.","Если бы вы переехали в новый город, вы очень быстро ___ друзей.","🏙️🧳🤝","would make","would make",["make","will make","made"],"Second conditional: If + Past Simple (moved), в главной части would + глагол: you would make friends."],
-[14,"Complete the second conditional sentence with the correct verb: Would she remember me if I ____ in touch after so many years.","Вспомнит ли она меня, если я ___ с ней связь спустя столько лет?","🤔📞👋","got","got",["get","would get","will get"],"В if-части second conditional стоит Past Simple: if I got in touch (get in touch — связаться)."],
-[15,"Complete the second conditional sentence with the correct verb: Homelessness wouldn’t be such a big problem if the government ____ more help.","Бездомность не была бы такой большой проблемой, если бы правительство ___ больше помощи.","🏚️🏛️🤲","provided","provided / gave",["provides","would provide","will give"],"В if-части — Past Simple: provided (gave). Главная часть уже содержит wouldn’t be."],
-[16,"Complete the second conditional sentence with the correct verb: If I told you the truth, you _____ me","Если бы я сказал тебе правду, ты бы мне ___","🤥🙅‍♂️👂","wouldn’t believe","wouldn’t believe",["won’t believe","don’t believe","didn’t believe"],"If I told (Past Simple) → в главной части would / wouldn’t + глагол: you wouldn’t believe me."],
-
-[17,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. The Hobbit is ______(short) book than The Lord of the Rings.","«Хоббит» — более короткая книга, чем «Властелин колец».","🐱📏📖","a shorter","a shorter",["the shortest","a more short","a short"],"Короткое прилагательное: short → shorter + than. Артикль a, потому что book в единственном числе."],
-[18,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. What is _________(expensive) thing you’ve ever bought?","Какая самая дорогая вещь из всех, что вы покупали?","💸🛍️🏷️","the most expensive","the most expensive",["the expensive","more expensive","the more expensive"],"Превосходная степень длинного прилагательного: the most + adjective → the most expensive."],
-[19,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. My new TV has ________(bad) picture than my old one.","У моего нового телевизора картинка хуже, чем у старого.","📺👎🌫️","a worse","a worse",["a badder","a more bad","the worst"],"Неправильная форма: bad → worse → the worst. Сравнение с than → worse; артикль a, так как picture в ед. числе."],
-[20,"Complete the sentence. Use the comparative or superlative form: ____(hot) desert of all is the Sahara and it’s in Africa","Самая жаркая из всех пустынь — Сахара, она в Африке.","🏜️🔥🌍","The hottest","The hottest",["The hotter","The most hot","The hotest"],"Короткое прилагательное в превосходной степени: the + -est, конечная согласная удваивается: hot → the hottest."],
-[21,"Complete the sentence. Use the comparative or superlative form: Who is _____(talkative) person in your family?","Кто в вашей семье самый разговорчивый?","🗣️👨‍👩‍👧‍👦🐱","the most talkative","the most talkative",["the talkativest","more talkative","the more talkative"],"talkative — длинное прилагательное (3 слога): превосходная степень the most talkative."],
-[22,"Complete the sentence. Use the comparative or superlative form: What is ____ (dangerous) animal in the world?","Какое животное в мире самое опасное?","🦈🐍🌍","the most dangerous","the most dangerous",["the dangerousest","more dangerous","the most danger"],"dangerous — длинное прилагательное: the most dangerous."],
-[23,"Complete the sentence. Use the comparative or superlative form: Is this ____ (cold) city in the Europe?","Это самый холодный город в Европе?","🥶🏙️🗺️","the coldest","the coldest",["the colder","the most cold","colder"],"cold — короткое прилагательное; превосходная степень: the coldest."],
-[24,"Complete the sentence. Use the comparative or superlative form: Who is ____ (popular) singer in your country?","Кто самый популярный певец в вашей стране?","🎤⭐🌟","the most popular","the most popular",["the popularest","more popular","the more popular"],"popular — длинное прилагательное: the most popular."],
-[25,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. Today’s comedies are __________(funny) than comedies in the past.","Сегодняшние комедии смешнее, чем комедии прошлого.","🎭😂🎬","funnier","funnier",["funnyer","more funnier","the funniest"],"funny оканчивается на -y: y меняется на i и добавляется -er: funnier + than."],
-[26,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. Who do you think is ________(good) actor in Hollywood?","Как вы думаете, кто лучший актёр Голливуда?","🎬🏆🌟","the best","the best",["the goodest","the most good","better"],"Неправильная форма: good → better → the best. Здесь нужна превосходная степень: the best."],
-[27,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. Johnny Depp is ____(attractive) now than when he was younger.","Джонни Депп сейчас привлекательнее, чем в молодости.","😎🎬📅","more attractive","more attractive",["attractiver","the most attractive","more attractively"],"attractive — длинное прилагательное; сравнительная степень: more attractive + than."],
-[28,"Complete the sentence. Use the comparative or superlative form of the adjectives in brackets. I’m (good) now than yesterday.","Мне сейчас лучше, чем вчера.","🤒➡️😀","better","better",["gooder","more good","the best"],"Неправильная форма: good → better. Сравнение с than: I’m better now than yesterday."],
-[29,"Complete the sentence. Use the comparative or superlative form: He thinks, Chinese is ____(difficult) language in the world","Он считает, что китайский — самый трудный язык в мире.","🇨🇳🈶📚","the most difficult","the most difficult",["the difficultest","more difficult","the more difficult"],"difficult — длинное прилагательное: превосходная степень the most difficult."],
-[30,"Complete the sentence. Use the comparative or superlative form: Valencia played ____ (bad) than Real Madrid yesterday","Вчера «Валенсия» сыграла хуже, чем «Реал Мадрид».","⚽🇪🇸👎","worse","worse",["badder","worst","more bad"],"Неправильная форма: bad → worse → worst. Есть than — значит, сравнительная степень: worse."],
-
-[31,"Choose the right variant: We haven’t got ____ sugar.","Выберите вариант: У нас нет ___ сахара.","🍚🚫🥄","any","any",["some","many","a few"],"sugar — неисчисляемое существительное. В отрицательном предложении используется any."],
-[32,"Choose the right variant: There are _____ books on the shelf.","Выберите вариант: На полке ___ книг.","📚📚🗄️","some","some / a lot of / many",["much","a little","any"],"books — исчисляемое во множественном числе: some, a lot of, many. Much и a little — только с неисчисляемыми; any в утверждении не ставится."],
-[33,"Choose the right variant: We have got ____ carrots in the fridge.","Выберите вариант: В холодильнике у нас ___ морковки.","🥕🥕🧊","some","some / a few",["much","a little","any"],"carrots — исчисляемое мн. число: some или a few. Much и a little — для неисчисляемых; any — для вопросов и отрицаний."],
-[34,"Choose the right variant: There is _____ milk in the bottle.","Выберите вариант: В бутылке ___ молока.","🥛🍼🐄","a little","a little / some",["a few","many","any"],"milk — неисчисляемое: a little (немного) или some. A few и many — только с исчисляемыми; any в утверждении не ставится."],
-[35,"Complete the sentence with the quantifiers: Unfortunately, there are ____ tablets at school, so we don’t often use them.","К сожалению, в школе ___ планшетов, поэтому мы редко ими пользуемся.","📱🏫😕","few","few",["little","much","any"],"tablets — исчисляемое мн. число, смысл отрицательный («к сожалению … редко используем»): few — «мало». Little — для неисчисляемых."],
-[36,"Complete the sentence with the quantifiers: There aren’t ____ interactive whiteboards in our school.","В нашей школе нет ___ интерактивных досок.","🏫🧑‍🏫🖥️","many","many",["much","a little","little"],"whiteboards — исчисляемое мн. число; в отрицательном предложении — many. Much, little, a little — для неисчисляемых."],
-[37,"Complete the sentence with the quantifiers: ____ people here have no free time at the weekend.","___ людей здесь не имеют свободного времени на выходных.","👥⏳🚫","Many","Many / Some",["Much","A little","Any"],"people — исчисляемое мн. число: Many / Some people. Much и a little — с неисчисляемыми."],
-[38,"Complete the sentence with the quantifiers: ____ of my friends have got phones.","___ моих друзей имеют телефоны.","👫📱📱","Most","Most / All",["Much","A little","Little"],"friends — исчисляемое мн. число: Most / All of my friends — «большинство / все». Much, little, a little — для неисчисляемых."],
-[39,"Complete the sentence with the quantifiers: Do you prefer tea or coffee? I like them ____","Что вы предпочитаете, чай или кофе? Мне нравятся ____","☕🍵😋","both","both",["either","neither","none"],"both — «оба, и то и другое»: I like them both. Either и neither относятся к выбору одного из двух."],
-
-[45,"Choose the correct preposition: The set of real numbers consists ___ all positive numbers.","Множество действительных чисел состоит ___ всех положительных чисел.","🔢➕➖","of","of",["from","to","by"],"consist of — «состоять из» (устойчивое сочетание глагола с предлогом of)."],
-[46,"Choose the correct preposition: The drawing of the number line may be extended ____ the right and left.","Рисунок числовой прямой можно продолжить ___ вправо и влево.","📏➡️⬅️","to","to",["of","at","by"],"extend to the right / left — продолжить вправо / влево; направление выражается предлогом to."],
-[47,"Choose the correct preposition: Every rational number corresponds _ appoint on the number line.","Каждому рациональному числу соответствует точка на числовой прямой.","🔢📍📏","to","to",["of","at","from"],"correspond to — «соответствовать чему-либо» (глагол + предлог to)."]
-];
-
-var GROUPS = [[12,16,"Second conditional"],[17,30,"Comparatives / Superlatives"],[31,39,"Quantifiers"],[45,47,"Prepositions (math)"]];
-var N = D.length; /* 31 */
-
-function groupOf(n){
-  for(var i=0;i<GROUPS.length;i++){ if(n>=GROUPS[i][0] && n<=GROUPS[i][1]) return GROUPS[i][2]; }
-  return "";
-}
-function rng(seed){
-  var a = seed >>> 0;
-  return function(){
-    a = (a + 0x6D2B79F5) >>> 0;
-    var t = a;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
-
-var Q = D.map(function(r, idx){
-  var opts = [r[4]].concat(r[6]);
-  var rand = rng(r[0] * 2654435761 + 12345);
-  for(var i=opts.length-1;i>0;i--){
-    var j = Math.floor(rand()*(i+1));
-    var t = opts[i]; opts[i] = opts[j]; opts[j] = t;
-  }
-  return {n:idx+1, q:r[1], ru:r[2], emoji:r[3], correct:r[4], all:r[5], opts:opts, correctIdx:opts.indexOf(r[4]), why:r[7], group:groupOf(r[0])};
-});
-
-var S = Q.map(function(){ return {chosen:null, revealed:false, hint:false}; });
-var cur = 0, view = "q";
-
-var $main = document.getElementById("main");
-var $counter = document.getElementById("counter");
-var $fill = document.getElementById("fill");
-var $track = document.getElementById("track");
-var $prev = document.getElementById("prev");
-var $next = document.getElementById("next");
-var $recall = document.getElementById("recall");
-
-function esc(s){
-  return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
-}
-function withBlanks(s){
-  return esc(s).replace(/_+/g,'<span class="blank"></span>');
-}
-function plural(n){
-  var m10 = n % 10, m100 = n % 100;
-  if(m10===1 && m100!==11) return "символ";
-  if(m10>=2 && m10<=4 && (m100<10 || m100>=20)) return "символа";
-  return "символов";
-}
-function hintText(q){
-  var c = q.correct, len = c.length;
-  var k = len<=3 ? 1 : (len<=6 ? 2 : 3);
-  var pre = c.slice(0,k).replace(/\s+$/,"");
-  return "ответ начинается на «" + pre + "…», " + len + " " + plural(len);
-}
-function isAnswered(i){ return S[i].chosen!==null || S[i].revealed; }
-
-function renderBar(){
-  if(view==="sum"){
-    $counter.textContent = "Итог";
-    $fill.style.width = "100%";
-    $track.setAttribute("aria-valuenow", String(N));
-    $prev.disabled = false;
-    $next.disabled = true;
-    $next.textContent = "Итог";
-  } else {
-    $counter.textContent = "Вопрос " + (cur+1) + "/" + N;
-    $fill.style.width = ((cur+1)/N*100).toFixed(2) + "%";
-    $track.setAttribute("aria-valuenow", String(cur+1));
-    $prev.disabled = cur===0;
-    $next.disabled = false;
-    $next.textContent = cur===N-1 ? "Итог" : "Дальше";
-  }
-}
-
-function renderQuestion(){
-  var q = Q[cur], st = S[cur];
-  var answered = isAnswered(cur);
-  var recall = $recall.checked && !answered;
-  var h = '<section class="card" aria-live="polite">';
-  h += '<span class="tag">' + esc(q.group) + ' · №' + q.n + '</span>';
-  h += '<div class="scene" aria-hidden="true">' + esc(q.emoji) + '</div>';
-  h += '<p class="q" lang="en">' + withBlanks(q.q) + '</p>';
-  h += '<p class="ru">' + withBlanks(q.ru) + '</p>';
-
-  if(!recall){
-    h += '<div class="opts" role="group" aria-label="Варианты ответа">';
-    for(var i=0;i<q.opts.length;i++){
-      var cls = "opt";
-      if(answered){
-        if(i===q.correctIdx) cls += " ok";
-        else if(i===st.chosen) cls += " bad";
-      }
-      h += '<button type="button" class="' + cls + '" data-act="pick" data-i="' + i + '"' + (answered ? ' disabled' : '') + '>';
-      h += '<span class="l">' + String.fromCharCode(65+i) + '</span><span lang="en">' + esc(q.opts[i]) + '</span></button>';
-    }
-    h += '</div>';
-  }
-
-  if(st.hint){
-    h += '<div class="hint">💡 Подсказка: ' + esc(hintText(q)) + '</div>';
-  }
-  if(!answered){
-    h += '<div class="actions">';
-    if(!st.hint) h += '<button type="button" class="btn" data-act="hint">💡 Подсказка</button>';
-    if(recall) h += '<button type="button" class="btn primary" data-act="reveal">Показать ответ</button>';
-    h += '</div>';
-  }
-
-  if(answered){
-    var ok = st.chosen!==null && st.chosen===q.correctIdx;
-    var cls2 = st.chosen===null ? "" : (ok ? " ok" : " bad");
-    var verdict = st.chosen===null ? "Ответ показан" : (ok ? "✓ Верно" : "✗ Неверно");
-    h += '<div class="res' + cls2 + '">';
-    h += '<p class="verdict">' + verdict + '</p>';
-    h += '<p>Правильный ответ: <b lang="en">' + esc(q.correct) + '</b></p>';
-    h += '<p class="why">' + esc(q.why) + '</p>';
-    h += '<p class="all">Все подходящие ответы: <span lang="en">' + esc(q.all) + '</span></p>';
-    h += '</div>';
-  }
-  h += '</section>';
-  $main.innerHTML = h;
-}
-
-function stats(){
-  var score=0, answered=0, revealedOnly=0, wrong=[];
-  for(var i=0;i<N;i++){
-    var st = S[i];
-    if(st.chosen!==null){
-      answered++;
-      if(st.chosen===Q[i].correctIdx) score++; else wrong.push(i);
-    } else if(st.revealed){
-      answered++; revealedOnly++;
-    }
-  }
-  return {score:score, answered:answered, revealedOnly:revealedOnly, wrong:wrong};
-}
-
-function renderSummary(){
-  var s = stats();
-  var h = '<section class="card">';
-  h += '<div class="score">' + s.score + ' / ' + N + '</div>';
-  h += '<p class="stats">Отвечено: ' + s.answered + ' из ' + N;
-  if(s.revealedOnly) h += ' · ответов без вариантов (не входят в счёт): ' + s.revealedOnly;
-  h += '</p>';
-  h += '<h2>Вопросы с ошибками</h2>';
-  if(s.wrong.length===0){
-    h += '<div class="allgood">' + (s.answered===0 ? 'Пока нет ответов — вернитесь к вопросам.' : 'Ошибок нет!') + '</div>';
-  } else {
-    h += '<ul class="wlist">';
-    for(var k=0;k<s.wrong.length;k++){
-      var i = s.wrong[k], q = Q[i], st = S[i];
-      h += '<li><span><b>№' + q.n + '</b> · ' + esc(q.group) + '<br>Ваш ответ: <span lang="en">' + esc(q.opts[st.chosen]) + '</span> · правильно: <b lang="en">' + esc(q.correct) + '</b></span>';
-      h += '<button type="button" class="btn small" data-act="open" data-i="' + i + '">Открыть</button></li>';
-    }
-    h += '</ul>';
-  }
-  h += '<div class="actions" style="margin-top:16px"><button type="button" class="btn primary" data-act="restart">Начать заново</button></div>';
-  h += '</section>';
-  $main.innerHTML = h;
-}
-
-function render(){
-  renderBar();
-  if(view==="sum") renderSummary(); else renderQuestion();
-}
-function toTop(){ window.scrollTo(0,0); }
-
-$main.addEventListener("click", function(e){
-  var el = e.target.closest("[data-act]");
-  if(!el || el.disabled) return;
-  var act = el.getAttribute("data-act");
-  if(act==="pick"){
-    if(isAnswered(cur)) return;
-    S[cur].chosen = parseInt(el.getAttribute("data-i"),10);
-    render();
-  } else if(act==="hint"){
-    S[cur].hint = true; render();
-  } else if(act==="reveal"){
-    S[cur].revealed = true; render();
-  } else if(act==="open"){
-    cur = parseInt(el.getAttribute("data-i"),10); view = "q"; render(); toTop();
-  } else if(act==="restart"){
-    S = Q.map(function(){ return {chosen:null, revealed:false, hint:false}; });
-    cur = 0; view = "q"; render(); toTop();
-  }
-});
-$prev.addEventListener("click", function(){
-  if(view==="sum"){ view = "q"; cur = N-1; }
-  else if(cur>0){ cur--; }
-  render(); toTop();
-});
-$next.addEventListener("click", function(){
-  if(view==="sum") return;
-  if(cur<N-1){ cur++; } else { view = "sum"; }
-  render(); toTop();
-});
-$recall.addEventListener("change", function(){ if(view==="q") render(); });
-
-render();
-})();
-</script>
-</body>
-</html>
+:root{--bg:#f3f5fb;--card:#fff;--ink:#16203a;--mute:#66708a;--acc:#3b4fd8;--acc2:#e8ebfc;--ok:#1f8a5b;--bad:#c7413a;--line:#dde2ef;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1424;--card:#171e33;--ink:#e6e9f5;--mute:#98a1bb;--acc:#8c9bff;--acc2:#252f52;--ok:#4fc98d;--bad:#ff7b72;--line:#2a3352;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1424;--card:#171e33;--ink:#e6e9f5;--mute:#98a1bb;--acc:#8c9bff;--acc2:#252f52;--ok:#4fc98d;--bad:#ff7b72;--line:#2a3352;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:28px 16px 56px}
+.top{display:flex;align-items:center;gap:14px;margin-bottom:22px}.logo{width:48px;height:48px;border-radius:14px;background:var(--acc);color:var(--card);display:grid;place-items:center;font:600 24px "Noto Serif",serif}
+h1{font:600 26px/1.2 "Noto Serif",Georgia,serif;margin:0}.sub{color:var(--mute);margin:2px 0 0;font-size:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 10px 30px -18px rgba(30,40,90,.35)}
+.lbl{font-weight:700;margin:0 0 10px}.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:9px 14px;font:inherit;font-size:15px;cursor:pointer}
+.chip small{color:var(--mute)}.chip.on{border-color:var(--acc);background:var(--acc2);font-weight:700}
+.go{width:100%;border:0;border-radius:14px;background:var(--acc);color:#fff;font:inherit;font-weight:800;font-size:17px;padding:15px;cursor:pointer}
+.go:disabled{opacity:.45;cursor:default}
+.meta{display:flex;justify-content:space-between;align-items:center;font-size:14px;color:var(--mute);margin-bottom:10px}
+.meta b{color:var(--ink)}.bar{height:8px;background:var(--acc2);border-radius:4px;overflow:hidden;margin-bottom:22px}.bar i{display:block;height:100%;width:0;background:var(--acc);border-radius:4px;transition:width .35s}
+.tag{display:inline-block;font-size:13px;background:var(--acc2);color:var(--acc);border-radius:8px;padding:3px 10px;margin-bottom:12px;font-weight:700}
+.q{font:600 21px/1.4 "Noto Serif",Georgia,serif;margin:0 0 20px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:13px 14px;margin-bottom:10px;font:inherit;cursor:pointer}
+.opt:hover:not(:disabled){border-color:var(--acc)}.opt .k{flex:none;width:28px;height:28px;border-radius:8px;background:var(--acc2);color:var(--acc);display:grid;place-items:center;font-weight:800;font-size:14px}
+.opt.sel{border-color:var(--acc);background:var(--acc2)}.opt:disabled{cursor:default}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 13%,var(--card))}.opt.ok .k{background:var(--ok);color:#fff}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 13%,var(--card))}.opt.bad .k{background:var(--bad);color:#fff}
+.row{display:flex;gap:10px;margin-top:8px}.ghost{flex:0 0 auto;border:1.5px solid var(--line);background:transparent;color:var(--mute);border-radius:14px;padding:0 16px;font:inherit;cursor:pointer}
+button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ring{width:150px;height:150px;border-radius:50%;margin:4px auto 16px;display:grid;place-items:center;background:conic-gradient(var(--acc) calc(var(--p)*1%),var(--acc2) 0)}
+.ring span{width:118px;height:118px;border-radius:50%;background:var(--card);display:grid;place-items:center;font:800 34px Manrope,sans-serif}
+.center{text-align:center}.rev{margin-top:22px}.rev h3{font-size:16px;margin:0 0 8px}
+.rev div{border-top:1px solid var(--line);padding:12px 0;font-size:15px}.rev b{display:block;margin-bottom:4px}.rev .y{color:var(--bad);text-decoration:line-through}.rev .c{color:var(--ok);font-weight:700}
+.hint{color:var(--mute);font-size:13px;text-align:center;margin-top:14px}.hidden{display:none}
+@media (max-width:520px){.box{padding:18px}.q{font-size:19px}}
+</style></head><body><main>
+<div class="top"><div class="logo">П</div><div><h1>Педагогика тесті</h1><p class="sub">Емтиханға дайындық · 149 сұрақ</p></div></div>
+<section id="start" class="box">
+<p class="lbl">Сұрақтар тобы</p><div class="chips" id="grp"></div>
+<p class="lbl">Сұрақ саны</p><div class="chips" id="cnt"></div>
+<button class="go" id="begin">Тестті бастау</button></section>
+<section id="quiz" class="box hidden">
+<button class="ghost" id="menu" style="padding:8px 14px;margin-bottom:14px">← Мәзірге шығу</button>
+<div class="meta"><span>Сұрақ <b id="pos"></b></span><span>Дұрыс: <b id="sc">0</b></span></div><div class="bar"><i id="pb"></i></div>
+<span class="tag" id="tg"></span><p class="q" id="qt"></p><div id="opts"></div>
+<div class="row"><button class="ghost" id="stop">Аяқтау</button><button class="go" id="act" disabled>Келесі сұрақ</button></div>
+<p class="hint">Жауапты басқанда бірден тексеріледі. Пернетақта: 1–4, Enter.</p></section>
+<section id="end" class="box hidden"><div class="center"><div class="ring" id="ring"><span id="res"></span></div><p id="rtxt"></p></div>
+<div class="row"><button class="go" id="again">Мәзірге шығу</button></div>
+<button class="go hidden" id="redo" style="margin-top:10px;background:var(--bad)">Қателерді қайта өту</button><div class="rev" id="rev"></div></section>
+</main><script>
+const D=[["Ақпарат беру тәсіліне қарай әдістерді жіктеу", "Сөздік, көрнекілік, практикалық", "3", ["Түсіндірмелі-иллюстративті, проблемалық, эвристикалық зерттеу әдістері", "Бақылау, рейтинг, сауалнама", "Тәрбие, білім беру, оқыту", "Философия, психология, физиология", "Үздіксіздік және сабақтастық", "Білім беруші, дамытушы, тәрбиелеуші"]], ["«Аксиология» ұғымын ғылымға енгізген", "П.Лапи", "1", ["М.Шелер", "Н.Гартман", "Г.Лотце"]], ["Аксиология дегеніміз", "Құндылықтардың табиғаты жайлы және дүниедегі құндылықтар жүйесі туралы философиялық ілім", "1", ["Аксиология", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "Әр түрлі философиялық жүйелердің адам тәрбиесіне бағытталған идеяларын тәжірибеде қолданатын философия ғылымының саласы", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды"]], ["Ақпараттарды жинау топтық пікірталастың қай сатысына жатады?", "Екінші сатысына", "1", ["Бірінші сатысына", "Үшінші сатысына", "Төртінші сатысына"]], ["Білім, білік, дағдыны оқытуға бағытталған, сызба бойынша жүзеге асырылатын оқыту түрі", "Дәстүрлі оқыту", "1", ["Қашықтықтан оқыту", "Кредиттік оқыту жүйесі", "Нені оқыту", "Түсіндіру", "Проблема арқылы білім алу", "Жеке тұлғаларының көзқарасына"]], ["Білім алушының өзіндік білім деңгейін көтеруге, білімді шығармашылықпен меңгеруге бағытталған білім берудің бейсызықтық жаңа технологясы қалай аталады?", "Кредиттік оқыту жүйесі", "1", ["Дәстүрлі оқыту түрі", "Қашықтықтан оқыту", "Үздіксіз білім беру қажеттілігіне", "Дәстүрлі оқыту", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Ерлер мен әйелдерді жеке оқыту"]], ["Білім мазмұнына қойылатын талаптар", "Білім мазмұнының тұтастығы, жоғары ғылыми және практикалық мәні, уақытқа сай болуы", "3", ["Лекцияның ғылыми дәлдігі, мысалдар келтіру, негізгі ойларды жинақтап айту , тірек ұғымдардың анықтамасын беру", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Орта білім берудің базалық мазмұнына, оқу жүктемесінің ең жоғарғы көлеміне, білім алушының даярлық деңгейі мен сапасына қойылатын талаптарды белгілейді; білім беру салалары бойынша білім, іскерлік және дағдыларды, түйінді құзыреттіліктер түріндегі күтілетін нәтижелерді нақтылайды", "Лекцияда берілген теориялық білімді нақтылау, қорыту, кәсіби дағдыны қалыптастыру, кері байланыс орнату", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы"]], ["Білім беру мазмұны", "Оқушылардың жан-жақты дамуын, олардың логикалық ойлауын, танымдық қызығушылығын қалыптастыруды, еңбек іс-әрекетіне дайындауды қамтамасыз ететін, мектепте оқытуға іріктелген білімдер, икемділіктер мен дағдылардың жүйесі", "1", ["Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау", "Орта білім берудің базалық мазмұнына, оқу жүктемесінің ең жоғарғы көлеміне, білім алушының даярлық деңгейі мен сапасына қойылатын талаптарды белгілейді; білім беру салалары бойынша білім, іскерлік және дағдыларды, түйінді құзыреттіліктер түріндегі күтілетін нәтижелерді нақтылайды", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау"]], ["Білім дегеніміз", "Деректерді білу, білімді тәжірибеде қолдану, көзқарастың қалыптасуы", "3", ["Студенттердің, оқушылардың белгілі жүйемен таным қызметін арттыру, озық педагогикалық тәжірибемен", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Әр түрлі философиялық жүйелердің адам тәрбиесіне бағытталған идеяларын тәжірибеде қолданатын философия ғылымының саласы", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Жаңа білім белгісіз дерек ретінде беріледі, жаңа материал проблемалық міндет түрінде болады"]], ["Білімдегі «инновация» ұғымы нені білдіреді?", "Жаңалық, жақсару, өзгеру", "3", ["Тәрбие, білім беру, оқыту", "Білім беруші, дамытушы, тәрбиелеуші", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Әңгіме, оқулықпен жұмыс", "Бақылау, рейтинг, сауалнама", "Үздіксіздік және сабақтастық"]], ["Білім беру мазмұнын анықтау қандай сұраққа жауап береді?", "Нені оқыту", "1", ["Мемлекеттік жалпыға міндетті білім беру стандарты", "Көрнекілік", "Ойлау қабілеті", "Дәстүрлі оқыту", "Оқу бағдарламасы", "Қашықтықтан оқыту"]], ["Бақылаудың диагностикалық функциясы", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "1", ["Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық", "Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар", "Диагностикалық, оқытушылық, тәрбиелеушілік", "Білім беруші, дамытушы, тәрбиелеуші", "Білім алушылардың оқу мен жұмысты қатар алып жүруіне мүмкіндік береді"]], ["Білім алушылардың ғылыми-зерттеу әрекетінің түрлері бөлінеді", "2-ге", "1", ["3-ке", "4-ке", "5-ке"]], ["Білім алушылардың сабақтан тыс уақыттағы ғылыми-зерттеу жұмысы", "Ғылыми үйірмелер", "1", ["Ойлау қабілеті", "Кредиттік оқыту жүйесі", "Әңгіме, оқулықпен жұмыс", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Оқу бағдарламасы", "Қашықтықтан оқыту"]], ["Білімнің мазмұнын, білім алушылардың даярлық деңгейін анықтайды", "Мемлекеттік жалпыға міндетті білім беру стандарты", "1", ["Үздіксіз білім беру қажеттілігіне", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Орта білім берудің базалық мазмұнына, оқу жүктемесінің ең жоғарғы көлеміне, білім алушының даярлық деңгейі мен сапасына қойылатын талаптарды белгілейді; білім беру салалары бойынша білім, іскерлік және дағдыларды, түйінді құзыреттіліктер түріндегі күтілетін нәтижелерді нақтылайды", "Нені оқыту", "Кредиттік оқыту жүйесі", "Білім беру жүйесінде"]], ["Бәсекеге лайық экономикасы бар мемлекеттер алдыңғы қатардан орын алу себептері неде?", "Білім беру жүйесінде", "1", ["Мемлекеттік жалпыға міндетті білім беру стандарты", "Кредиттік оқыту жүйесі", "Қашықтықтан оқыту", "Жалпыға бірдей білім беру", "Үздіксіздік және сабақтастық", "Жан-жақты даму қажеттілігіне"]], ["Бақылау әдісіне не жатады?", "Жобаны қорғау", "1", ["Дәстүрлі оқыту түрі", "Конструктивті", "Әлеуметтану", "Танымдық ойындар", "Экстернат", "Түсіндіру"]], ["Белгіленген жұмыстардың қайсысы реформа жүргізудің алғашқы кезеңіне (1991-1995) кірмейді?", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "1", ["Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Оқытушының жетекшілігімен жүргізілетін студенттердің өзіндік жұмыстарына", "Жоғары білім жүйесін модернизациялау,оның мазмұнын жаңарту", "Жаңа білім белгісіз дерек ретінде беріледі, жаңа материал проблемалық міндет түрінде болады"]], ["Визуалдық лекция", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "1", ["Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру", "Әрбір оқушының немесе оқушылар топтарының мүмкіндіктері мен мұқтаждарын барынша есепке алу", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс"]], ["Ғылыми-педагогикалық зерттеу әдістері табиғи (лабораториялық)", "Бақылау, рейтинг, сауалнама", "3", ["Педагогикалық бақылау, әңгіме, құжаттарды зерттеу, сауалнама, тест", "Педагогикалық бақылау, мектеп құжаттарын зерттеу, модельдеу әдісі, тест, сауалнама", "Философия, психология, физиология", "Педагогикалық зерттеулердің әдістері туралы ғылым", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Диагностикалық, оқытушылық, тәрбиелеушілік"]], ["Даму", "Адам ағзасының сандық және сапалық өзгерістері", "1", ["Тұлғаны жан-жақты және үйлесімді дамыту", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Құндылықтардың табиғаты жайлы және дүниедегі құндылықтар жүйесі туралы философиялық ілім", "Үздіксіздік және сабақтастық", "Теориялық және технологиялық"]], ["Дамыған мемлекеттерде жоғары білім беруді жетілдірудің тиімді тәжірибесіне не жатады?", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "1", ["Ерлер мен әйелдерді жеке оқыту", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Жоғары білім жүйесін модернизациялау,оның мазмұнын жаңарту", "Педагогикалық зерттеулердің әдістері туралы ғылым", "Мемлекеттік жалпыға міндетті білім беру стандарты"]], ["Дамыған елдерде жоғары оқу орындарында жұмыстың қай түріне көп көңіл бөлінеді?", "Оқытушының жетекшілігімен жүргізілетін студенттердің жұмыстарына", "1", ["Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Оқытушылардың сұранысына сәйкес болуы", "Әр баланың әлеуметтік жағдайы", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Дипломнан кейінгі деңгейде мамандар даярлайтын жоғары оқу орындарының көбеюі", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты"]], ["Дидактикалық мақсаттағы сипатына қарай әдістердің", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау", "4", ["Оқушылардың жан-жақты дамуын, олардың логикалық ойлауын, танымдық қызығушылығын қалыптастыруды, еңбек іс-әрекетіне дайындауды қамтамасыз ететін, мектепте оқытуға іріктелген білімдер, икемділіктер мен дағдылардың жүйесі", "Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Лекцияда берілген теориялық білімді нақтылау, қорыту, кәсіби дағдыны қалыптастыру, кері байланыс орнату", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Оқыту мақсаты, міндеттері, мазмұны, формалары, әдістері және нәтижелеріжүйесі", "Педагогикалық бақылау, мектеп құжаттарын зерттеу, модельдеу әдісі, тест, сауалнама"]], ["Дамыған мемлекеттерде жоғары білім беруді жетілдірудің тиімді тәжірибесі", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "1", ["Ерлер мен әйелдерді жеке оқыту", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Жоғары білім жүйесін модернизациялау,оның мазмұнын жаңарту", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Оқытушының жетекшілігімен жүргізілетін студенттердің жұмыстарына"]], ["Дамыған елдердегі жоғары оқу орындары неге басты назар аударады?", "Оқытушының жетекшілігімен жүргізілетін студенттердің өзіндік жұмыстарына", "1", ["Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Әр баланың әлеуметтік жағдайы", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Оқытушылардың сұранысына сәйкес болуы", "Дипломнан кейінгі деңгейде мамандар даярлайтын жоғары оқу орындарының көбеюі", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық"]], ["Ертеден келе жатқан, мәні өзгермеген, тәрбиенің идеал-мақсаты", "Тұлғаны жан-жақты және үйлесімді дамыту", "1", ["Адам ағзасының сандық және сапалық өзгерістері", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Өзін-өзі ұстай алу қабілеті", "Білім беруші, дамытушы, тәрбиелеуші", "Тұлғалық және іскерлік қасиеттер мен кәсіптік біліктілік жиынтығы", "Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау"]], ["Ересектерді оқыту жөніндегі ғылым", "Андрагогика", "1", ["Оқытудың ғылымилығы", "Әлеуметтану", "Пікірталас", "Нені оқыту", "Көрнекілік", "Адам тәрбиесі жөніндегі ғылым"]], ["Елдің әлемдік рыноктағы алатын орны мен ұстанымы ең алдымен неге байланысты?", "Сол елдің ұлттық білім беру жүйесіне", "1", ["Үздіксіз білім беру қажеттілігіне", "Жан-жақты даму қажеттілігіне", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Үздіксіздік және сабақтастық", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Жалпыға бірдей білім беру"]], ["Жоғары мектеп оқытушысының атқаратын функциялары", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "4", ["Диагностикалық, оқытушылық, тәрбиелеушілік", "Педагогикалық бақылау, мектеп құжаттарын зерттеу, модельдеу әдісі, тест, сауалнама", "Білім мазмұнының тұтастығы, жоғары ғылыми және практикалық мәні, уақытқа сай болуы", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Білім беруші, дамытушы, тәрбиелеуші", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты"]], ["Жоғары мектептегі педагогикалық бақылаудың функциясы", "Диагностикалық, оқытушылық, тәрбиелеушілік", "3", ["Білім беруші, дамытушы, тәрбиелеуші", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Тәрбие, білім беру, оқыту", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру"]], ["Жаңа материалды меңгеру, бекіту, бақылау, бағалау оқытудың қай түріне жатады?", "Дәстүрлі оқыту түрі", "1", ["Кредиттік оқыту жүйесі", "Қашықтықтан оқыту", "Жобаны қорғау", "Әлеуметтану", "Көрнекілік", "Экстернат"]], ["Жағдаяттарды қарастырудың үшінші кезеңі", "Топаралық пікірталас", "1", ["Шағын топтағы талқылау", "Ақпарат жинау", "Жағдаятты бағалау"]], ["«Жеңілден қиынға», «Белгіліден белгісізге», «қарапайымнан күрделіге» деген оқыту принципі", "Жүйелілік және бірізділік", "2", ["Үздіксіздік және сабақтастық", "Ерлер мен әйелдерді жеке оқыту", "Көрнекілік", "Әңгіме, оқулықпен жұмыс", "Дамыта оқыту принципіне", "Теориялық және технологиялық"]], ["Жаңа материалды меңгеру, бекіту, бағалау, оқытушының іс-әрекетін қайталау оқытудың қай түріне жатады?", "Дәстүрлі оқыту", "1", ["Кредиттік оқыту жүйесі", "Конструктивті", "Әлеуметтану", "Көрнекілік", "Түсіндіру", "Қиындықты шешу"]], ["Жоғары оқу орындарының бағыттарына жатпайтын көрсеткіш", "Оқытушылардың сұранысына сәйкес болуы", "1", ["Жеке тұлғаларының көзқарасына", "Жеке кәсіпкерлік қызметке даярлау", "Оқытушының жетекшілігімен жүргізілетін студенттердің жұмыстарына", "Өзіндік жұмыс", "Әр баланың әлеуметтік жағдайы", "Өзін-өзі ұстай алу қабілеті"]], ["Жоғары оқу орындарында дискуссиялық әдістерді қолдану барысында білім алушылардың қандай танымдық процестері дамиды?", "Ойлау қабілеті", "1", ["Өзін-өзі ұстай алу қабілеті", "Ғылыми үйірмелер", "Жеке әдістемелік", "Қашықтықтан оқыту", "Пікірталас", "Нені оқыту"]], ["Жоғары оқу орындарында дискуссиялық әдістерді қолдану барысында ненің тәрбиелік мәні зор?", "Өзін-өзі ұстай алу қабілеті", "1", ["Ойлау қабілеті", "Жеке тұлғаларының көзқарасына", "Оқытушылардың сұранысына сәйкес болуы", "Қарым-қатынас әдісі", "Жеке әдістемелік", "Оқытушының жетекшілігімен жүргізілетін студенттердің жұмыстарына"]], ["Жоғары мектептегі оқыту үдерісі жүйесіне жатпайды", "Жеке кәсіпкерлік қызметке даярлау", "1", ["Қарым-қатынас әдісі", "Өзіндік жұмыс", "Оқытушылардың сұранысына сәйкес болуы", "Әр баланың әлеуметтік жағдайы", "Жеке тұлғаларының көзқарасына", "Ерлер мен әйелдерді жеке оқыту"]], ["Жоғары мектеп оқытушысы студенттердің белсенділігін арттыру мақсатында неге сүйенбеуі тиіс?", "Әр баланың әлеуметтік жағдайы", "1", ["Оқытушының жетекшілігімен жүргізілетін студенттердің өзіндік жұмыстарына", "Жеке кәсіпкерлік қызметке даярлау", "Пікірталас", "Қарым-қатынас әдісі", "Өзіндік жұмыс", "Оқытушылардың сұранысына сәйкес болуы"]], ["Жоғары мектептегі оқытудың принциптеріне жатпайды", "Өзіндік жұмыс", "1", ["Жеке кәсіпкерлік қызметке даярлау", "Пікірталас", "Түсіндіру", "Қарым-қатынас әдісі", "Әр баланың әлеуметтік жағдайы", "Қиындықты шешу"]], ["«Жалпы алғанда білім берудің болашағы, оның жаңаруға деген икемділігі ересектердің білім деңгейіне байланысты» деген тұжырым неге байланысты айтылған?", "Үздіксіз білім беру қажеттілігіне", "1", ["Жан-жақты даму қажеттілігіне", "Сол елдің ұлттық білім беру жүйесіне", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Жалпыға бірдей білім беру", "Кредиттік оқыту жүйесі", "Үздіксіздік және сабақтастық"]], ["Жоғары мектеп педагогикасының технологиялық функциясы", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру", "1", ["Педагогикалық зерттеулердің әдістері туралы ғылым", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "Қарым-қатынас әдісі", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Жеке кәсіпкерлік қызметке даярлау"]], ["Жоғары мектеп педагогикасының функциясы", "Теориялық және технологиялық", "2", ["Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Үздіксіздік және сабақтастық", "Әр баланың әлеуметтік жағдайы", "Жүйелілік және бірізділік", "Жеке кәсіпкерлік қызметке даярлау", "Пікірталас"]], ["Жоғары мектеп педагогикасының теориялық функциясы", "Педагогикалық құбылыстардың заңдылықтары мен байланыстарын анықтау", "1", ["Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Педагогикалық үдерістің қоғамның әлеуметтік-экономикалық қажеттілігімен негізделуі", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты"]], ["Жоғары оқу орындарының басым бағыттарына жатпайтын түрі", "Жеке тұлғаларының көзқарасына", "1", ["Оқытушылардың сұранысына сәйкес болуы", "Жеке кәсіпкерлік қызметке даярлау", "Өзін-өзі ұстай алу қабілеті", "Қарым-қатынас әдісі", "Ерлер мен әйелдерді жеке оқыту", "Ойлау қабілеті"]], ["Жоғары мектеп практикасында оқыту үдерісіне енгізілген тұлғалық сенімге негізделген тәрбие әдісі", "Қарым-қатынас әдісі", "1", ["Жеке кәсіпкерлік қызметке даярлау", "Түсіндіру", "Өзіндік жұмыс", "Әр баланың әлеуметтік жағдайы", "Пікірталас", "Дамыта оқыту принципіне"]], ["Жоғары мектеп педагогикасындағы оқытудың белсенді әдістері", "Пікірталас", "1", ["Түсіндіру", "Әр баланың әлеуметтік жағдайы", "Өзіндік жұмыс", "Қарым-қатынас әдісі", "Дидактика", "Ойлау қабілеті"]], ["Жоғары мектеп педагогикасындағы оқытудың дәстүрлі әдісі", "Түсіндіру", "1", ["Пікірталас", "Қарым-қатынас әдісі", "Өзіндік жұмыс", "Дидактика", "Әр баланың әлеуметтік жағдайы", "Дәстүрлі оқыту"]], ["Зерттеушілік бағыт ретінде білім беру философиясы қай кезеңде бөлінді?", "ХХ ғ. 40-жылдары", "1", ["ХХ ғ. 20-жылдары", "ХХ ғ. 60-жылдары", "ХІХ ғ. 80-жылдары"]], ["Индивидтің өзі өмір сүріп жатқан қоғамның әлеуметтік және мәдени құндылықтарын меңгеру ғылымның қай саласына жатады?", "Әлеуметтану", "1", ["Дәстүрлі оқыту түрі", "Андрагогика", "Көрнекілік", "Аксиология", "Конструктивті", "Жобаны қорғау"]], ["Инновациялық білім үлгісінің негізгі белгілері", "Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "3", ["Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Оқушылардың жан-жақты дамуын, олардың логикалық ойлауын, танымдық қызығушылығын қалыптастыруды, еңбек іс-әрекетіне дайындауды қамтамасыз ететін, мектепте оқытуға іріктелген білімдер, икемділіктер мен дағдылардың жүйесі", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау"]], ["Кешкі оқу", "Білім алушылардың оқу мен жұмысты қатар алып жүруіне мүмкіндік береді", "1", ["Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Әңгіме, оқулықпен жұмыс", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы"]], ["Қандай оқыту принципі сезім органдарын оқыту материалдарын қабылдауға және өңдеуге мақсатты қатыстыруды талап етеді?", "Көрнекілік", "1", ["Нені оқыту", "Өзіндік жұмыс", "Қиындықты шешу", "Оқу бағдарламасы", "Лекция", "Оқытудың ғылымилығы"]], ["Қашықтықтан оқыту дегеніміз", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "1", ["Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Студенттердің, оқушылардың белгілі жүйемен таным қызметін арттыру, озық педагогикалық тәжірибемен"]], ["Қолдану деңгейіне қарай педагогикалық технологиялар бөлінеді", "Жеке әдістемелік", "1", ["Ойлау қабілеті", "Кредиттік оқыту жүйесі", "Пікірталас", "Өзін-өзі ұстай алу қабілеті", "Оқу бағдарламасы", "Қашықтықтан оқыту"]], ["Қарым-қатынастың құрылымына кіреді", "Субъект, объект", "2", ["Қарым-қатынас әдісі", "Сыныппен болатын әңгімені модельдеу", "Балаға ізгілік тұрғысынан қарау, талап ету педагогикасынан қарым-қатынас педагогикасына өту", "«өнер», «шеберлік»", "Әңгіме, оқулықпен жұмыс", "Жүйелілік және бірізділік"]], ["Қазақстан Республикасында білім беру жүйесі қандай принципке негізделеді", "Үздіксіздік және сабақтастық", "2", ["Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Ерлер мен әйелдерді жеке оқыту", "Жан-жақты даму қажеттілігіне", "Тәрбие, білім беру, оқыту", "Жүйелілік және бірізділік", "Жалпыға бірдей білім беру"]], ["Қабылдау, пайымдау, қорыту, бекіту, тәжірибеде қолдану", "Білімді игеру үдерісінің кезеңдері", "1", ["Қашықтықтан оқыту", "Сыныппен болатын әңгімені модельдеу", "Үздіксіз білім беру қажеттілігіне", "Жеке кәсіпкерлік қызметке даярлау", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Ойлау қабілеті"]], ["Құндылықтар туралы философиялық ілім", "Аксиология", "1", ["Құндылықтардың табиғаты жайлы және дүниедегі құндылықтар жүйесі туралы философиялық ілім", "Әлеуметтану", "Философия", "Неотомизм", "Пікірталас", "Нені оқыту"]], ["Қазақстан Республикасында жоғары білім беру жүйесін реформалау қай жылы басталды?", "1991", "1", ["1986", "1993", "1995"]], ["ҚР білім беру жүйесін ұйымдастырудың академиялық еркіндігінің кеңеюі, қаржыландыру мәселелері қай кезеңді қамтиды ?", "Үшінші", "1", ["Бірінші", "Екінші", "Төртінші"]], ["Қайсысы интеллектуалдық ойындарға жатады?", "Тренинг", "1", ["Әлеуметтану", "Конструктивті", "Жобаны қорғау", "Танымдық ойындар", "Басқару"]], ["Қазіргі кезеңгі ақпараттық білім техникалары, телекоммуникация жүйесін қолдану арқылы оқыту түрі", "Қашықтықтан оқыту", "1", ["Дәстүрлі оқыту", "Кредиттік оқыту жүйесі", "Білімдер жүйесін баяндау", "Проблема арқылы білім алу", "Білімді игеру үдерісінің кезеңдері", "Дәстүрлі оқыту түрі"]], ["ҚР жоғары білім беру жүйесін реформалаудың бірінші кезеңінде қандай іс-шаралар өткізілді?", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "1", ["Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Жоғары білім жүйесін модернизациялау,оның мазмұнын жаңарту", "Үздіксіздік және сабақтастық", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Сол елдің ұлттық білім беру жүйесіне"]], ["ҚР реформалаудың екінші кезеңіндегі жетістіктер", "Жоғары білім жүйесін модернизациялау,оның мазмұнын жаңарту", "2", ["Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Үздіксіз білім беру қажеттілігіне", "Үздіксіздік және сабақтастық"]], ["Қазақстан Республикасындағы білім берудің мемлекеттік саясаты принципіне жатпайды", "Ерлер мен әйелдерді жеке оқыту", "1", ["Үздіксіздік және сабақтастық", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Жеке кәсіпкерлік қызметке даярлау", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Кредиттік оқыту жүйесі", "Өзіндік жұмыс"]], ["Қалыптасу-бұл", "Қоғамдық көзқарасының болуы", "1", ["Жеке тұлғаларының көзқарасына", "Оқытушылардың сұранысына сәйкес болуы", "Өзін-өзі ұстай алу қабілеті", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "Жан-жақты даму қажеттілігіне", "Әлеуметтану"]], ["Қазақстандағы тұңғыш жоғары оқу орны қашан ашылды?", "1928 жылы", "1", ["1918 жылы", "1936 жылы", "1945 жылы"]], ["Лекцияның түрлері", "Берілген сұрақтар бойынша ауызша баяндау", "1", ["Білімдер жүйесін баяндау", "Проблемалық-ізденушілік", "Лекция", "Оқу жоспары негізінде", "Жаңа білім белгісіз дерек ретінде беріледі, жаңа материал проблемалық міндет түрінде болады", "Оқытушылардың сұранысына сәйкес болуы"]], ["Лекцияға қойылатын талаптар", "Лекцияның ғылыми дәлдігі, мысалдар келтіру, негізгі ойларды жинақтап айту , тірек ұғымдардың анықтамасын беру", "4", ["Білім мазмұнының тұтастығы, жоғары ғылыми және практикалық мәні, уақытқа сай болуы", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Лекцияда берілген теориялық білімді нақтылау, қорыту, кәсіби дағдыны қалыптастыру, кері байланыс орнату", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Тәрбие, білім беру, оқыту", "Жеке тұлға, іс-әрекет, таным, құрылымдық-жүйелік ілімдер"]], ["Лекцияның ақпараттық функциялары", "Білімдер жүйесін баяндау", "1", ["Қашықтықтан оқыту", "Кредиттік оқыту жүйесі", "Сол елдің ұлттық білім беру жүйесіне", "Берілген сұрақтар бойынша ауызша баяндау", "Проблема арқылы білім алу", "Жалпыға бірдей білім беру"]], ["Л.В.Занковтың оқыту жүйесінің принципі", "Қиындықты шешу", "1", ["Өзіндік жұмыс", "Қашықтықтан оқыту", "Оқытудың ғылымилығы", "Көрнекілік", "Кредиттік оқыту жүйесі", "Дамыта оқыту принципіне"]], ["Модульдік оқыту технологиясы негізделген", "Дамыта оқыту принципіне", "1", ["Кредиттік оқыту жүйесі", "Қарым-қатынас әдісі", "Оқытудың ғылымилығы", "Проблемалық тапсырмаларды таңдау", "Қиындықты шешу", "Өзіндік жұмыс"]], ["Мазмұны бойынша лабораториялық-практикалық жұмыстың түрлері", "Проблемалық-ізденушілік", "1", ["Берілген сұрақтар бойынша ауызша баяндау", "Әңгіме, оқулықпен жұмыс", "Проблема арқылы білім алу", "Оқу жоспары негізінде", "Қарым-қатынас әдісі", "Таныс емес білімдер"]], ["Мемлекеттік жалпыға міндетті білім беру стандарты", "Орта білім берудің базалық мазмұнына, оқу жүктемесінің ең жоғарғы көлеміне, білім алушының даярлық деңгейі мен сапасына қойылатын талаптарды белгілейді; білім беру салалары бойынша білім, іскерлік және дағдыларды, түйінді құзыреттіліктер түріндегі күтілетін нәтижелерді нақтылайды", "2", ["Мемлекеттік жалпыға міндетті білім беру стандарты", "Оқушылардың жан-жақты дамуын, олардың логикалық ойлауын, танымдық қызығушылығын қалыптастыруды, еңбек іс-әрекетіне дайындауды қамтамасыз ететін, мектепте оқытуға іріктелген білімдер, икемділіктер мен дағдылардың жүйесі", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Білім мазмұнының тұтастығы, жоғары ғылыми және практикалық мәні, уақытқа сай болуы", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Оқыту мақсаты, міндеттері, мазмұны, формалары, әдістері және нәтижелеріжүйесі"]], ["Мұғалімнің өзіндік таным деңгейін білдіретін компонент", "Гностикалық", "1", ["Кредиттік оқыту жүйесі", "Өзіндік жұмыс", "Конструктивті", "Экстернат", "Таным теориясы", "Ойлау қабілеті"]], ["Ортағасырлық діни философ Ф.Аквинскийден бастау алған әдіснамалық бағыт", "Неотомизм", "1", ["Философия", "Аксиология", "Таным теориясы", "Дәстүрлі оқыту", "Экстернат", "Түсіндіру"]], ["Оқыту үдерісінің қозғаушы күштері", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық", "1", ["Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Оқытушының жетекшілігімен жүргізілетін студенттердің өзіндік жұмыстарына", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау"]], ["Оқу-танымдық іс-әрекетті ынталандыру әдісі", "Танымдық ойындар", "1", ["Таным теориясы", "Ойлау қабілеті", "Қарым-қатынас әдісі", "Конструктивті", "Жобаны қорғау", "Педагогикалық үдеріс"]], ["Ойындар неше топқа бөлінеді?", "5 топқа", "1", ["3 топқа", "4 топқа", "6 топқа"]], ["Оқытуды ұйымдастырудың негізгі формасы", "Сабақ", "1", ["Лекция", "Экстернат", "Негіз", "Қарым-қатынас әдісі", "Түсіндіру", "Жүйелілік"]], ["Оқыту үдерісінің функциялары", "Білім беруші, дамытушы, тәрбиелеуші", "3", ["Диагностикалық, оқытушылық, тәрбиелеушілік", "Тәрбие, білім беру, оқыту", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық", "Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар"]], ["Оқыту үдерісінің жалпы заңдылықтарын қарастыратын педагогиканың бөлімі", "Дидактика", "1", ["Түсіндіру", "Пікірталас", "Лекция", "Қарым-қатынас әдісі", "Педагогикалық үдеріс", "Философия"]], ["Оқыту үдерісінің компоненттері", "Оқыту мақсаты, міндеттері, мазмұны, формалары, әдістері және нәтижелеріжүйесі", "4", ["Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау", "Орта білім берудің базалық мазмұнына, оқу жүктемесінің ең жоғарғы көлеміне, білім алушының даярлық деңгейі мен сапасына қойылатын талаптарды белгілейді; білім беру салалары бойынша білім, іскерлік және дағдыларды, түйінді құзыреттіліктер түріндегі күтілетін нәтижелерді нақтылайды", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Педагогикалық бақылау, мектеп құжаттарын зерттеу, модельдеу әдісі, тест, сауалнама"]], ["Оқыту принципін атаңыз", "Оқытудың ғылымилығы", "1", ["Дамыта оқыту принципіне", "Қиындықты шешу", "Өзіндік жұмыс", "Андрагогика", "Көрнекілік", "Қарым-қатынас әдісі"]], ["Оқыту принципі", "Оқыту үдерісін ұйымдастыруға қойылатын талаптар", "1", ["Жеке кәсіпкерлік қызметке даярлау", "Көрнекілік", "Дамыта оқыту принципіне", "Қарым-қатынас әдісі", "Ерлер мен әйелдерді жеке оқыту", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық"]], ["Оқыту үдерісінің құрылымы", "Мақсат, мазмұн, әдістер, ұйымдастыру формасы", "4", ["Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Білім беруші, дамытушы, тәрбиелеуші", "Оқыту үдерісін ұйымдастыруға қойылатын талаптар", "Жеке тұлға, іс-әрекет, таным, құрылымдық-жүйелік ілімдер", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту"]], ["Оқыту үдерісінің қозғаушы күштері", "Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар", "1", ["Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Әрбір оқушының немесе оқушылар топтарының мүмкіндіктері мен мұқтаждарын барынша есепке алу", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау"]], ["Оқытудың нәтижесін тексерудің мәні", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "1", ["Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау"]], ["Оқытушының оқу материалын ауызша, монологты, жүйелі, бірізді баяндауын білдіретін оқыту үдерісін ұйымдастыру формаларының бірі", "Лекция", "1", ["Сабақ", "Дидактика", "Көрнекілік", "Негіз", "Берілген сұрақтар бойынша ауызша баяндау", "Қарым-қатынас әдісі"]], ["Оқытушы мен білім алушы әрекетінің түрлеріне байланысты оқыту әдістері бөлінеді", "Әңгіме, оқулықпен жұмыс", "2", ["Кредиттік оқыту жүйесі", "Ғылыми үйірмелер", "Ойлау қабілеті", "Білім алушылардың оқу мен жұмысты қатар алып жүруіне мүмкіндік береді", "Ерлер мен әйелдерді жеке оқыту", "Проблемалық-ізденушілік"]], ["Оқыту", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "1", ["Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Лекцияда берілген теориялық білімді нақтылау, қорыту, кәсіби дағдыны қалыптастыру, кері байланыс орнату", "Оқушылардың жан-жақты дамуын, олардың логикалық ойлауын, танымдық қызығушылығын қалыптастыруды, еңбек іс-әрекетіне дайындауды қамтамасыз ететін, мектепте оқытуға іріктелген білімдер, икемділіктер мен дағдылардың жүйесі"]], ["Оқу пәнінің мазмұнын ашатын тақырыптардың кезектестігін, оларды игеруге бөлінген уақытты және оның мақсаты мен міндеттерін анықтайтын құжат", "Оқу бағдарламасы", "1", ["Мемлекеттік жалпыға міндетті білім беру стандарты", "Нені оқыту", "Көрнекілік", "Ғылыми үйірмелер", "Жеке әдістемелік", "Оқу жоспары негізінде"]], ["Оқу белсенділігінің әдіснамалық негізі", "Таным теориясы", "1", ["Ойлау қабілеті", "Танымдық ойындар", "Гностикалық", "Қарым-қатынас әдісі", "Таныс емес білімдер", "Пікірталас"]], ["Педагогикалық іс-әрекеттің коммуникативтік компоненттерінің құрамы", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "1", ["Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Балаға ізгілік тұрғысынан қарау, талап ету педагогикасынан қарым-қатынас педагогикасына өту", "Сыныппен болатын әңгімені модельдеу", "Конструктивті", "Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары"]], ["Педагогикалық қарым-қатынастың бірінші кезеңі", "Сыныппен болатын әңгімені модельдеу", "1", ["Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "Қарым-қатынас әдісі", "Білімді игеру үдерісінің кезеңдері", "Балаға ізгілік тұрғысынан қарау, талап ету педагогикасынан қарым-қатынас педагогикасына өту", "Адам тәрбиесі жөніндегі ғылым", "Жоғары білімнің нормативі және құқықты базасының қалыптастырылуы"]], ["Педагогикалық іс-әрекеттің мәні", "Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "1", ["Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Педагогикалық үдерістің қоғамның әлеуметтік-экономикалық қажеттілігімен негізделуі", "Педагогикалық үдеріс"]], ["Педагогикалық үдерістің негізгі заңдылықтары", "Педагогикалық үдерістің қоғамның әлеуметтік-экономикалық қажеттілігімен негізделуі", "1", ["Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Педагогикалық құбылыстардың заңдылықтары мен байланыстарын анықтау", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі"]], ["Педагогикалық зерттеу әдістері", "Педагогикалық бақылау, әңгіме, құжаттарды зерттеу, сауалнама, тест", "4", ["Бақылау, рейтинг, сауалнама", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Түсіндірмелі-иллюстративті, проблемалық, эвристикалық зерттеу әдістері", "Оқыту мақсаты, міндеттері, мазмұны, формалары, әдістері және нәтижелеріжүйесі", "Жеке тұлға, іс-әрекет, таным, құрылымдық-жүйелік ілімдер", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау"]], ["Педагогикалық іс-әрекет дегеніміз", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "1", ["Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "Оның әлеуметтік мәнін көрсететін қасиеттер жиынтығы", "Кредиттік оқыту жүйесі", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Әр түрлі философиялық жүйелердің адам тәрбиесіне бағытталған идеяларын тәжірибеде қолданатын философия ғылымының саласы"]], ["Педагог іс-әрекетінің обьектісі", "Педагогикалық үдеріс", "1", ["Педагогикалық жүйе", "Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Конструктивті", "Дидактика", "Педагогикалық процесс", "Қарым-қатынас әдісі"]], ["Педагогтың өз іс-әрекетін құру ерекшелігі педагогикалық іс-әрекеттің қай компонентіне жатады?", "Конструктивті", "1", ["Педагогикалық үдеріс", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "Жобаны қорғау", "Әлеуметтану", "Гностикалық", "Танымдық ойындар"]], ["Педагогтың қай қызметі жетекші рөл атқарады?", "Басқару", "1", ["Философия", "Түсіндіру", "Дидактика", "Пікірталас", "Конструктивті", "Жеке әдістемелік"]], ["Педагогикалық менеджменттің анықтамасы", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "2", ["Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Педагогикалық құбылыстардың заңдылықтары мен байланыстарын анықтау", "Диагностикалық, оқытушылық, тәрбиелеушілік", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық", "Жеке кәсіпкерлік қызметке даярлау"]], ["Педагогикалық әдіснама", "Педагогикалық зерттеулердің әдістері туралы ғылым", "1", ["Оқыту мен тәрбие заңдылықтарын зерттеу", "Бақылау, рейтинг, сауалнама", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Адам тәрбиесі жөніндегі ғылым", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты"]], ["Практикалық сабақтың мақсаты", "Лекцияда берілген теориялық білімді нақтылау, қорыту, кәсіби дағдыны қалыптастыру, кері байланыс орнату", "4", ["Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау", "Білім мазмұнының тұтастығы, жоғары ғылыми және практикалық мәні, уақытқа сай болуы", "Жаңа білім белгісіз дерек ретінде беріледі, жаңа материал проблемалық міндет түрінде болады", "Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Лекцияның ғылыми дәлдігі, мысалдар келтіру, негізгі ойларды жинақтап айту , тірек ұғымдардың анықтамасын беру"]], ["«Принцип» ұғымы нені білдіреді?", "Негіз", "1", ["Әдіс", "Мақсат", "Нәтиже"]], ["Педагогикалық технологияларды мазмұнына қарай топтау", "Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "1", ["Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "Әрбір оқушының немесе оқушылар топтарының мүмкіндіктері мен мұқтаждарын барынша есепке алу", "Студенттердің, оқушылардың белгілі жүйемен таным қызметін арттыру, озық педагогикалық тәжірибемен", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру"]], ["Пәндер бойынша оқу бағдарламасы нені басшылыққа ала отырып жасалады", "Оқу жоспары негізінде", "1", ["Проблемалық-ізденушілік", "Дамыта оқыту принципіне", "Қарым-қатынас әдісі", "Таныс емес білімдер", "Жалпыға бірдей білім беру", "Оқу бағдарламасы"]], ["Практикалық сабақтарға не тән?", "Іс-әрекеттің үлгілерін көрсету, сабақтардың үзінділерін көрсету, әртүрлі еңбек істерін орындату", "3", ["Түсіндірмелі-иллюстративті, проблемалық, эвристикалық зерттеу әдістері", "Білім мазмұнының тұтастығы, жоғары ғылыми және практикалық мәні, уақытқа сай болуы", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Сөздік, көрнекілік, практикалық"]], ["Проблемалық лекцияның ерекшелігі", "Жаңа білім белгісіз дерек ретінде беріледі, жаңа материал проблемалық міндет түрінде болады", "2", ["Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Лекцияда берілген теориялық білімді нақтылау, қорыту, кәсіби дағдыны қалыптастыру, кері байланыс орнату", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "Деректерді білу, білімді тәжірибеде қолдану, көзқарастың қалыптасуы", "Жоғары білім жүйесін модернизациялау,оның мазмұнын жаңарту"]], ["Проблемалық жағдаяттың негізгі компоненті", "Таныс емес білімдер", "1", ["Проблема арқылы білім алу", "Жалпыға бірдей білім беру", "Жан-жақты даму қажеттілігіне", "Проблемалық тапсырмаларды таңдау", "Экстернат", "Қарым-қатынас әдісі"]], ["Педагогика ғылымы міндеттерінің бірі", "Оқыту мен тәрбие заңдылықтарын зерттеу", "1", ["Педагогикалық зерттеулердің әдістері туралы ғылым", "Адам тәрбиесі жөніндегі ғылым", "Диагностикалық, оқытушылық, тәрбиелеушілік", "Ғылымның, ғылыми зерттеулердің инновациялық сипаты", "Бақылау, рейтинг, сауалнама", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты"]], ["Педагогикалық шеберлік", "Тұлғалық және іскерлік қасиеттер мен кәсіптік біліктілік жиынтығы", "1", ["Оның әлеуметтік мәнін көрсететін қасиеттер жиынтығы", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "Білім алушылардың білім, білік, дағдыларының деңгейін айқындау үдерісі", "Жеке тұлға, іс-әрекет, таным, құрылымдық-жүйелік ілімдер", "Тұлғаны жан-жақты және үйлесімді дамыту", "Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі"]], ["Педагогиканың әдіснамалық негіздері", "Жеке тұлға, іс-әрекет, таным, құрылымдық-жүйелік ілімдер", "4", ["Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Тұлғалық және іскерлік қасиеттер мен кәсіптік біліктілік жиынтығы", "Түсіндірмелі-иллюстративті, проблемалық, эвристикалық зерттеу әдістері", "Мақсат, мазмұн, әдістер, ұйымдастыру формасы", "Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы"]], ["Педагогикалық зерттеу әдістері", "Педагогикалық бақылау, мектеп құжаттарын зерттеу, модельдеу әдісі, тест, сауалнама", "4", ["Бақылау, рейтинг, сауалнама", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Диагностикалық, оқытушылық, тәрбиелеушілік", "Білім алу, дағдылар мен икемділіктерді меңгеру, шығармашылықты қалыптастыру, білім алу, дағды, икемділіктерді бақылау", "Оқыту мақсаты, міндеттері, мазмұны, формалары, әдістері және нәтижелеріжүйесі", "Түсіндірмелі-иллюстративті, проблемалық, эвристикалық зерттеу әдістері"]], ["Прагматизмнің аса көрнекті өкілі", "Д.Дьюи", "1", ["Ж.Ж.Руссо", "И.Ф.Гербарт", "А.Дистервег"]], ["Педагогикалық антропологияның негізін салушы", "К.Д.Ушинский", "1", ["А.С.Макаренко", "Ы.Алтынсарин", "Я.А.Коменский"]], ["Педагогиканың негізгі ұғымдары", "Тәрбие, білім беру, оқыту", "3", ["Білім беруші, дамытушы, тәрбиелеуші", "Жалпыға бірдей білім беру", "Диагностикалық, оқытушылық, тәрбиелеушілік", "Үздіксіздік және сабақтастық", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Қарым-қатынас әдісі"]], ["Проблемалық оқытудың басты ұраны", "Проблема арқылы білім алу", "1", ["Қашықтықтан оқыту", "Кредиттік оқыту жүйесі", "Проблемалық тапсырмаларды таңдау", "Таныс емес білімдер", "Дәстүрлі оқыту", "Ерлер мен әйелдерді жеке оқыту"]], ["Проблемалық оқытудағы негізгі қиыншылықтар", "Проблемалық тапсырмаларды таңдау", "1", ["Проблема арқылы білім алу", "Дамыта оқыту принципіне", "Қарым-қатынас әдісі", "Таныс емес білімдер", "Жеке кәсіпкерлік қызметке даярлау", "Әр баланың әлеуметтік жағдайы"]], ["Педагогика төмендегі ғылымдардың қайсысымен тығыз байланысады?", "Философия, психология, физиология", "3", ["Бақылау, рейтинг, сауалнама", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Диагностикалық, оқытушылық, тәрбиелеушілік", "Тәрбие, білім беру, оқыту", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі"]], ["Педагогика- бұл", "Адам тәрбиесі жөніндегі ғылым", "1", ["Оқыту мен тәрбие заңдылықтарын зерттеу", "Педагогикалық зерттеулердің әдістері туралы ғылым", "Әр түрлі философиялық жүйелердің адам тәрбиесіне бағытталған идеяларын тәжірибеде қолданатын философия ғылымының саласы", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру", "Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Өзін-өзі ұстай алу қабілеті"]], ["Педагогика қай ғылымның қойнауында дамыған?", "Философия", "1", ["Түсіндіру", "Неотомизм", "Дидактика", "Пікірталас", "Аксиология", "Әлеуметтану"]], ["Педагогиканы ғылым ретінде философиялық білімдер жүйесінен бөлген ғалым", "Ф.Бэкон", "1", ["Я.А.Коменский", "Аристотель", "И.Кант"]], ["Педагогиканың ғылым ретінде дамуын анықтайды", "Адамды өмірге және еңбекке дайындаудың объективті қажеттілігі", "1", ["Оқу-тәрбие үдерісін жүзеге асыру арқылы жеке адамды өмірге дайындау", "Педагогикалық құбылыстардың заңдылықтары мен байланыстарын анықтау", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Тұлғалық және іскерлік қасиеттер мен кәсіптік біліктілік жиынтығы", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру"]], ["Педагогиканың зерттеу обьектісі", "Педагогикалық жүйе", "1", ["Педагогикалық үдеріс", "Педагогикалық процесс", "Ғылыми үйірмелер", "Жеке әдістемелік", "Педагогикалық зерттеулердің әдістері туралы ғылым", "Конструктивті"]], ["Педагогиканың зерттеу нысаны", "Педагогикалық процесс", "1", ["Педагогикалық жүйе", "Педагогикалық зерттеулердің әдістері туралы ғылым", "Педагогикалық үдеріс", "Жалпыға бірдей білім беру", "Оқыту мен тәрбие заңдылықтарын зерттеу", "Ғылыми үйірмелер"]], ["Сабақтастықты жүзеге асыруға мүмкіндік беретін принцип", "Жүйелілік", "1", ["Көрнекілік", "Өзіндік жұмыс", "Лекция", "Қиындықты шешу", "Дәстүрлі оқыту", "Ғылыми үйірмелер"]], ["Саралап оқыту", "Әрбір оқушының немесе оқушылар топтарының мүмкіндіктері мен мұқтаждарын барынша есепке алу", "1", ["Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "Оқу тапсырмалары мен оқушылардың білім деңгейі арасындағы қарама-қайшылықтар", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы", "Оқу тапсырмалары мен студенттердің білім деңгейі арасындағы қарама-қайшылық", "Білім алушылардың оқу мен жұмысты қатар алып жүруіне мүмкіндік береді"]], ["Студенттердің педагогика пәніне деген қызығушылығын арттыру үшін", "Студенттердің, оқушылардың белгілі жүйемен таным қызметін арттыру, озық педагогикалық тәжірибемен", "2", ["Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "Деректерді білу, білімді тәжірибеде қолдану, көзқарастың қалыптасуы", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "Оқушылардың белгілі бір бағдарлама, пән бойынша білім беру стандартына сай білімді меңгеру деңгейін анықтау", "Қазақстандық білім беру стандарттары және жоғары оқу орындарының қызметін реттейтін жаңа нормативтік-құқықтық ережелер қабылданды"]], ["Студенттердің өзіндік жұмысы", "Нақты нәтиже алу үшін оқытушының тікелей көмегінсіз орындалатын сапалы түрде жоспарланып, ұйымдастырылып, әдістемелік тұрғыдан бағытталған жұмыс", "1", ["Электрондық және коммуникациялық құралдар арқылы білім беру ұйымдарынан алыста орналасқан адамдардың оқу-танымдық қызметіне әдістемелі түрде басшылық жасау", "Оқытушының жетекшілігімен жүргізілетін студенттердің өзіндік жұмыстарына", "Оқушы мен мұғалімнің мақсатты түрде білім, білік және дағдыны меңгеруге бағытталған өзара әрекет жасау үдерісі", "Адам – қоғам - табиғат қатынасын үйлестіруге бағытталған жүйелік ойлау, дүниетаным мәдениетін қалыптастыру, оқытудың мазмұны мен әдістерін шығармашылық іс-әрекет әдістерін меңгеру", "Оқыту, білім беру, тәрбиелеу, ұйымдастыру, студенттерді ғылыми-зерттеу жұмысына тарту", "Жаңа мүмкіндіктерді іздеу нәтижесі, психологиялық-педагогикалық ғылым жетістіктері әсерінен мазмұнын өзгертетін оқытудың белсенді формасы"]], ["«Технология» термині қандай ұғымды білдіреді?", "«өнер», «шеберлік»", "2", ["Үздіксіздік және сабақтастық", "Теориялық және технологиялық", "Жеке әдістемелік", "Субъект, объект", "Кредиттік оқыту жүйесі", "Дамыта оқыту принципіне"]], ["Тірек сигналдары арқылы оқыту технологиясының авторы", "В.Ф.Шаталов", "1", ["Л.В.Занков", "В.В.Давыдов", "Е.Н.Ильин"]], ["Тек қорытынды бақылау арқылы білімі бағаланатын студенттің өзіндік білім алуына негізделген оқу формасы", "Экстернат", "1", ["Сабақ", "Қашықтықтан оқыту", "Таныс емес білімдер", "Дәстүрлі оқыту түрі", "Кредиттік оқыту жүйесі", "Нені оқыту"]], ["Тұлға дегеніміз", "Оның әлеуметтік мәнін көрсететін қасиеттер жиынтығы", "1", ["Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Тұлғалық және іскерлік қасиеттер мен кәсіптік біліктілік жиынтығы", "Үздіксіз білім беру қажеттілігіне", "Оқытушылардың сұранысына сәйкес болуы", "Педагогикалық үдерістің қоғамның әлеуметтік-экономикалық қажеттілігімен негізделуі", "Әр баланың әлеуметтік жағдайы"]], ["Тәрбие тәжірибесін жинақтау ісі алғаш қай елдерде жүзеге аса бастады", "Ежелгі Қытайда, Индияда, Египетте, Грекияда", "4", ["Ежелгі Римде, Персияда, Вавилонда, Византияда", "Ортағасырлық Еуропада, Араб елдерінде", "Қайта өрлеу дәуіріндегі Италияда, Францияда"]], ["Тәрбие философиясы дегеніміз", "Әр түрлі философиялық жүйелердің адам тәрбиесіне бағытталған идеяларын тәжірибеде қолданатын философия ғылымының саласы", "1", ["Білім алушының тұлғалық зияткерлік дамуына бағытталған педагогтың ықпалы", "Адам тәрбиесі жөніндегі ғылым", "Құндылықтардың табиғаты жайлы және дүниедегі құндылықтар жүйесі туралы философиялық ілім", "Деректерді білу, білімді тәжірибеде қолдану, көзқарастың қалыптасуы", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Білімді игеру үдерісінің кезеңдері"]], ["Топтық пікірталастың бірінші сатысы", "Бағдарлау", "1", ["Бағалау", "Ақпарат жинау", "Талқылау"]], ["Танымдық әрекет сипатына қарай әдістерді жіктеу", "Түсіндірмелі-иллюстративті, проблемалық, эвристикалық зерттеу әдістері", "3", ["Сөздік, көрнекілік, практикалық", "Бақылау, рейтинг, сауалнама", "ЖОО-дағы ғылымның,ғылыми зерттеулердің иновациялық сипаты", "Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "Жеке тұлға, іс-әрекет, таным, құрылымдық-жүйелік ілімдер", "Іс-әрекеттің үлгілерін көрсету, сабақтардың үзінділерін көрсету, әртүрлі еңбек істерін орындату"]], ["Үздіксіз білім беру қажеттілігі неге байланысты емес?", "Жан-жақты даму қажеттілігіне", "1", ["Үздіксіз білім беру қажеттілігіне", "Сол елдің ұлттық білім беру жүйесіне", "Үздіксіздік және сабақтастық", "Жалпыға бірдей білім беру", "Білім беру жүйесінде", "Таныс емес білімдер"]], ["Халықаралық білім беру стандарттары бойынша мамандықтардың жаңа классификаторы қашан енгізілді?", "2001 жылы", "1", ["1997 жылы", "2005 жылы", "2010 жылы"]], ["Шетелдердегі оқу орындарында маңызды құрылымдық өзгерістерге нені жатқызады?", "Дипломнан кейінгі деңгейде мамандар даярлайтын жоғары оқу орындарының көбеюі", "1", ["Оқытушының жетекшілігімен жүргізілетін студенттердің өзіндік жұмыстарына", "Мемлекеттік жалпыға міндетті білім беру стандарты", "Оқытушылардың сұранысына сәйкес болуы", "Жеке кәсіпкерлік қызметке даярлау", "Жеке тұлғаларының көзқарасына", "Педагогикалық практикаға педагогика ғылымының жетістіктерін ендіру"]], ["Ынтымақтастық педагогикасы идеясын ұсынған педагогтар", "Ш.А. Амоношвили, С.Н.Лысенкова", "2", ["В.В.Давыдов, Д.Б.Эльконин", "Л.В.Занков, В.Ф.Шаталов", "Е.Н.Ильин, И.П.Волков"]], ["Ынтымақтастық педагогикасының мақсаты", "Балаға ізгілік тұрғысынан қарау, талап ету педагогикасынан қарым-қатынас педагогикасына өту", "2", ["Педагогикалық мақсатқа сай қатынастарды қалыптастыру біліктілігі", "Сыныппен болатын әңгімені модельдеу", "Оқушылардың іс-әрекетін белсендіру мен тиімділігін арттыру педагогикалық технологиялары", "Оқыту үдерісін басқару, мектепішілік басқаруды жүзеге асыру", "Студенттердің, оқушылардың белгілі жүйемен таным қызметін арттыру, озық педагогикалық тәжірибемен", "Педагогикалық құбылыстардың заңдылықтары мен байланыстарын анықтау"]], ["Ірі блокты негізде оқыту технологиясының ғылыми негіздемесін жасаушы ғалымдар", "Н.Эрдниев пен В.Шаталов", "2", ["В.Давыдов пен Д.Эльконин", "Л.Занков пен Е.Ильин", "Ш.Амонашвили мен С.Лысенкова"]], ["Я.А.Коменскийдің негізгі педагогикалық идеясы", "Жалпыға бірдей білім беру", "1", ["Үздіксіз білім беру қажеттілігіне", "Тәрбие, білім беру, оқыту", "Үздіксіздік және сабақтастық", "Жан-жақты даму қажеттілігіне", "Білім беру жүйесінде", "Таныс емес білімдер"]], ["Экзистенциализмнің көрнекті өкілі", "Н.А.Бердяев", "1", ["Ж.П.Сартр", "А.Камю", "М.Хайдеггер"]]];
+const G=[["all","Барлығы"],["1","Бір жауапты"],["2","Екі жауапты"],["3","Үш жауапты"]];
+const TG={"1":"Бір жауап","2":"Екі жауап","3":"Үш жауап","4":"Үштен көп жауап"};
+let g="all",c=20,Q=[],i=0,s=0,wrong=[],sel=null,checked=false,cur=[];
+const $=x=>document.getElementById(x);
+const sh=a=>{a=a.slice();for(let k=a.length-1;k>0;k--){const j=Math.random()*(k+1)|0;[a[k],a[j]]=[a[j],a[k]]}return a};
+function chips(el,arr,get,set){el.innerHTML="";arr.forEach(v=>{const b=document.createElement("button");b.className="chip"+(get()===v[0]?" on":"");b.innerHTML=v[1];b.onclick=()=>{set(v[0]);chips(el,arr,get,set)};el.appendChild(b)})}
+const inG=(x,k)=>x[2]===k||(k==="3"&&x[2]==="4");
+const cnt=k=>k==="all"?D.length:D.filter(x=>inG(x,k)).length;
+function draw(){chips($("grp"),G.map(v=>[v[0],v[1]+" <small>"+cnt(v[0])+"</small>"]),()=>g,v=>g=v);chips($("cnt"),[[10,"10"],[20,"20"],[30,"30"],[0,"Барлығы"]],()=>c,v=>c=v)}
+function show(){const q=Q[i];checked=false;sel=null;$("pos").textContent=(i+1)+" / "+Q.length;$("pb").style.width=(i/Q.length*100)+"%";
+$("tg").textContent=TG[q[2]];$("qt").textContent=q[0];cur=sh([q[1],...sh(q[3]).slice(0,q[2]==="4"?2:3)]);$("opts").innerHTML="";
+cur.forEach((t,n)=>{const b=document.createElement("button");b.className="opt";b.innerHTML='<span class="k">'+"ABCD"[n]+"</span><span></span>";b.lastChild.textContent=t;b.onclick=()=>choose(n);$("opts").appendChild(b)});
+$("act").textContent=i+1<Q.length?"Келесі сұрақ":"Нәтижені көру";$("act").disabled=true}
+function choose(n){if(checked)return;sel=n;[...$("opts").children].forEach((b,k)=>b.classList.toggle("sel",k===n));$("act").disabled=false;check()}
+function check(){const q=Q[i];checked=true;const bs=[...$("opts").children];bs.forEach((b,k)=>{b.disabled=true;b.classList.remove("sel");if(cur[k]===q[1])b.classList.add("ok")});
+if(cur[sel]===q[1])s++;else{bs[sel].classList.add("bad");wrong.push([q,cur[sel]])}$("sc").textContent=s;$("act").textContent=i+1<Q.length?"Келесі сұрақ":"Нәтижені көру";$("act").focus()}
+$("act").onclick=()=>{if(!checked)return check();i++;i<Q.length?show():end()};
+$("stop").onclick=()=>{if(checked)i++;Q=Q.slice(0,i);Q.length?end():reset()};
+document.addEventListener("keydown",e=>{if($("quiz").classList.contains("hidden"))return;const n="1234".indexOf(e.key);if(n>=0&&n<cur.length)choose(n);if(e.key==="Enter"&&!$("act").disabled){e.preventDefault();$("act").click()}});
+function end(){$("quiz").classList.add("hidden");$("end").classList.remove("hidden");const p=Math.round(s/Q.length*100);$("ring").style.setProperty("--p",p);$("res").textContent=p+"%";
+$("rtxt").textContent=Q.length+" сұрақтың "+s+" сұрағына дұрыс жауап бердіңіз.";$("redo").classList.toggle("hidden",!wrong.length);
+$("rev").innerHTML=wrong.length?"<h3>Қате жауаптар</h3>":"";wrong.forEach(([q,y])=>{const d=document.createElement("div");d.innerHTML='<b></b><div class="y"></div><div class="c"></div>';d.style.padding="12px 0";d.children[0].textContent=q[0];d.children[1].textContent=y;d.children[1].style.border=d.children[2].style.border="0";d.children[1].style.padding=d.children[2].style.padding="0";d.children[2].textContent=q[1];$("rev").appendChild(d)})}
+function run(list){Q=list;i=0;s=0;wrong=[];$("sc").textContent=0;["start","end"].forEach(x=>$(x).classList.add("hidden"));$("quiz").classList.remove("hidden");show()}
+$("begin").onclick=()=>{const p=sh(g==="all"?D:D.filter(x=>inG(x,g)));run(c?p.slice(0,c):p)};
+$("redo").onclick=()=>run(sh(wrong.map(w=>w[0])));
+function reset(){["quiz","end"].forEach(x=>$(x).classList.add("hidden"));$("start").classList.remove("hidden");draw()}
+$("again").onclick=reset;$("menu").onclick=reset;draw();
+</script></body></html>
